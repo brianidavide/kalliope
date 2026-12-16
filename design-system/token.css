@@ -1026,40 +1026,42 @@
    l'elenco delle lingue che sta in ogni pagina e per la pagina della scelta. Il latino di base lo disegna Lexend, prima nella pila
    (correzione dopo il giudizio: come faccia di questa famiglia lo stesso file si scaricava due volte); il cinese («中文») è disegnato
    dal carattere di sistema. Tutte le facce hanno lo stesso intervallo di pesi: con
-   intervalli diversi il browser ne sceglie un gruppo solo e le altre scritture cadono sul carattere di sistema (provato). */
+   intervalli diversi il browser ne sceglie un gruppo solo e le altre scritture cadono sul carattere di sistema (provato).
+   font-display: block, non swap: finché il file (pochi KB) arriva, Chrome disegnava «Čeština» ed «Ελληνικά» con il ripiego scomponendo la
+   lettera, e l'accento finiva staccato («Cˇeština», «Ελληνικα´»: visto il 16/12/2026 a rete lenta). Meglio il nome invisibile per un attimo. */
 @font-face {
   font-family: "Kalliope nomi delle lingue";
   src: url("caratteri/lexend/Lexend-wght-nomi.woff2") format("woff2");
   font-weight: 100 900;
-  font-display: swap;
+  font-display: block;
   unicode-range: U+0100-024F;
 }
 @font-face {
   font-family: "Kalliope nomi delle lingue";
   src: url("caratteri/geologica/Geologica-wght-nomi.woff2") format("woff2");
   font-weight: 100 900;
-  font-display: swap;
+  font-display: block;
   unicode-range: U+0370-03FF, U+0400-045F;
 }
 @font-face {
   font-family: "Kalliope nomi delle lingue";
   src: url("caratteri/readex-pro/ReadexPro-wght-nomi.woff2") format("woff2");
   font-weight: 100 900;   /* lo stesso intervallo delle altre facce della famiglia: con intervalli diversi il browser ne sceglie un gruppo solo e le altre scritture cadono sul carattere di sistema (provato) */
-  font-display: swap;
+  font-display: block;
   unicode-range: U+0621-064A;
 }
 @font-face {
   font-family: "Kalliope nomi delle lingue";
   src: url("caratteri/noto-sans-devanagari/NotoSansDevanagari-wght-nomi.woff2") format("woff2");
   font-weight: 100 900;
-  font-display: swap;
+  font-display: block;
   unicode-range: U+0900-097F;
 }
 @font-face {
   font-family: "Kalliope nomi delle lingue";
   src: url("caratteri/noto-sans-bengali/NotoSansBengali-wght-nomi.woff2") format("woff2");
   font-weight: 100 900;
-  font-display: swap;
+  font-display: block;
   unicode-range: U+0980-09FF;
 }
 /* l'urdu ha un suo volto: le stesse lettere arabe, in nastaliq; si usa con :lang(ur) */
@@ -1067,7 +1069,7 @@
   font-family: "Kalliope nomi delle lingue urdu";
   src: url("caratteri/noto-nastaliq-urdu/NotoNastaliqUrdu-wght-nomi.woff2") format("woff2");
   font-weight: 400 700;
-  font-display: swap;
+  font-display: block;
   unicode-range: U+0600-06FF;
 }
 :root {
