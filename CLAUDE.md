@@ -16,7 +16,7 @@ per i caratteri stanno in `materiali-locali/playwright/`. I campioni vocali, i m
 
 ## Il sito e il design system: da dove si riparte
 
-**Stato al 9/12/2026.** Aggiorna questa sezione ogni volta che lo stato cambia.
+**Stato al 16/12/2026.** Aggiorna questa sezione ogni volta che lo stato cambia.
 
 - **Il sito è `website/`** (prima si chiamava `site/`). La home è quella nuova, nella direzione 2 «Alla pari, in
   riunione», scelta dal proprietario il 14/11/2026 fra tre direzioni rese.
@@ -92,6 +92,14 @@ per i caratteri stanno in `materiali-locali/playwright/`. I campioni vocali, i m
   - La 0.1 è pubblicata su GitHub dal 20/11/2026 e su AUR dal 26/11/2026 come [kalliope-bin 0.1-1](https://aur.archlinux.org/packages/kalliope-bin).
   - Per un repository pubblico GitHub Actions è gratuito. Una release parte con un push su `main` che cambia la versione (dal
     26/11/2026 senza chiedere, alle condizioni di «Commit, push e release senza chiedere»).
+- **Il repository è `brianidavide/kalliope`** (spostato il 16/12/2026 dall'organizzazione SANSEVIERIA-OU, richiesta del
+  proprietario: «possiam spostare kalliope sotto brianidavide su github?»). Il sito è <https://brianidavide.github.io/kalliope/>.
+  GitHub manda avanti i vecchi indirizzi del repository, ma non quelli di Pages: per questo il repository
+  `SANSEVIERIA-OU/sansevieria-ou.github.io` contiene una pagina di rimando per ogni pagina del sito, che conserva l'ancora, e una 404
+  che rimanda qualunque altro percorso. Se il sito aggiunge pagine, quei rimandi si rigenerano. Nell'organizzazione non si crea mai un
+  repository chiamato `kalliope`, perché spegnerebbe i rimandi di GitHub. L'identificativo del programma resta
+  `io.github.sansevieria_ou.kalliope`, così le icone già fissate continuano a funzionare. Il copyright resta di SANSEVIERIA OÜ. Uscito
+  con la **1.2**.
 - **Il telefono** (17/11/2026): «non è per telefono: è solo desktop per il momento». Il sito non dice «non ancora» per
   il telefono.
 
