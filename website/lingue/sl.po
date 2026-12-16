@@ -110,8 +110,8 @@ msgstr "Jeziki"
 #: 404.html index.html installa/index.html non-ancora/index.html perche/index.html riunione/index.html stato/index.html
 #, kalliope-markup, python-brace-format
 msgctxt "piede.testo"
-msgid "Versione {{kalliope.version}} del {{kalliope.date}}. Gratis, con il codice pubblico: puoi usarlo, studiarlo, modificarlo e condividerlo, ma non rivenderlo. Modello fair-code, licenza SANSEVIERIA 1.1. Prodotto da SANSEVIERIA OÜ. Questo sito non usa cookie né statistiche."
-msgstr "Različica {{kalliope.version}} z dne {{kalliope.date}}. Brezplačen program z javno dostopno izvorno kodo. Lahko ga uporabljaš, preučuješ, spreminjaš in deliš z drugimi, prodajati pa ga ne smeš. Model fair-code, licenca SANSEVIERIA 1.1. Kalliope razvija SANSEVIERIA OÜ. To spletno mesto ne uporablja piškotkov in ne zbira statistike obiska."
+msgid "Versione {{kalliope.version}} del {{kalliope.date}}. Gratis, con il codice pubblico: puoi usarlo, studiarlo, modificarlo e condividerlo, ma non rivenderlo. Modello fair-code, licenza SANSEVIERIA 1.1. Prodotto da Davide Briani. Questo sito non usa cookie né statistiche."
+msgstr "Različica {{kalliope.version}} z dne {{kalliope.date}}. Brezplačen program z javno dostopno izvorno kodo. Lahko ga uporabljaš, preučuješ, spreminjaš in deliš z drugimi, prodajati pa ga ne smeš. Model fair-code, licenca SANSEVIERIA 1.1. Kalliope razvija Davide Briani. To spletno mesto ne uporablja piškotkov in ne zbira statistike obiska."
 
 #: index.html
 #, kalliope-markup
@@ -3698,8 +3698,8 @@ msgstr "Kdo razvija Kalliope?"
 #: stato/index.html
 #, kalliope-markup
 msgctxt "st.d.chi.a"
-msgid "SANSEVIERIA OÜ; gli autori sono nel file NOTICE del codice. Non c'è un'assistenza telefonica, né un indirizzo e‑mail, né una certificazione: le segnalazioni passano da GitHub."
-msgstr "SANSEVIERIA OÜ. Avtorji so navedeni v datoteki NOTICE ob izvorni kodi. Kalliope nima certifikata. Telefonske podpore in e-poštnega naslova nimamo. Težave lahko prijaviš na GitHubu."
+msgid "Davide Briani, che ne ha i diritti; gli altri autori sono nel file NOTICE del codice. Non c'è un'assistenza telefonica, né un indirizzo e‑mail, né una certificazione: le segnalazioni passano da GitHub."
+msgstr "Davide Briani, ki ima pravice za program. Drugi avtorji so navedeni v datoteki NOTICE ob izvorni kodi. Kalliope nima certifikata. Telefonske podpore in e-poštnega naslova nimamo. Težave lahko prijaviš na GitHubu."
 
 #. Tags in the text (move the words, keep every tag, each inside the same tag):
 #.   <1> = <span class="freccia" aria-hidden="true">
@@ -4502,8 +4502,8 @@ msgstr "Bere glasovna sporočila (.opus)."
 #: crates/app/ui/kalliope/modali.slint
 #, kalliope-slint
 msgctxt "programma.modali.sansevieria-ou-licenza-sansevieria"
-msgid "© SANSEVIERIA OÜ. Licenza SANSEVIERIA 1.1."
-msgstr "© SANSEVIERIA OÜ. Licenca SANSEVIERIA 1.1."
+msgid "© Davide Briani. Licenza SANSEVIERIA 1.1."
+msgstr "© Davide Briani. Licenca SANSEVIERIA 1.1."
 
 #. The button that closes the About window.
 #: crates/app/ui/kalliope/modali.slint

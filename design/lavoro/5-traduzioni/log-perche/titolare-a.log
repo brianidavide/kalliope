@@ -1,0 +1,627 @@
+OpenAI Codex v0.178.0
+--------
+workdir: /workspace/kalliope
+model: gpt-6.2-astra
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: high
+reasoning summaries: none
+session id: 01a2805a-4a41-7823-ab55-38c84b1eb019
+--------
+user
+# The rights holder is a person, not a company (16 December 2026)
+
+The owner of Kalliope has said that the rights belong to him, Davide Briani, a person. Three Italian texts that named the company
+SANSEVIERIA OÜ as the one behind Kalliope now name him. The licence itself does not change: it is still «SANSEVIERIA 1.1», and
+SANSEVIERIA OÜ is still the company that signs commercial permissions (that sentence, `st.licenze.testo`, is unchanged; do not touch
+it). The owner has approved this work and wants it done by you, whole, now. Do not stop to ask; finish every language of `LANGS`.
+
+In `website/lingue/LANG.po` three entries are marked `#, fuzzy`, with the old translation in `msgstr` and the old Italian in `#|`:
+
+1. `piede.testo`, the footer of every page: «… Prodotto da SANSEVIERIA OÜ.» became «… Prodotto da Davide Briani.»
+2. `st.d.chi.a`, the answer to «Chi c'è dietro?» on the page «Stato e limiti»: «SANSEVIERIA OÜ; gli autori sono nel file NOTICE del
+   codice.» became «Davide Briani, che ne ha i diritti; gli altri autori sono nel file NOTICE del codice.» The rest is unchanged.
+3. `programma.modali.sansevieria-ou-licenza-sansevieria`, a line in the program's «Informazioni»: «© SANSEVIERIA OÜ. Licenza
+   SANSEVIERIA 1.1.» became «© Davide Briani. Licenza SANSEVIERIA 1.1.» (The key keeps its old name on purpose.)
+
+Rules:
+- Change only what the Italian changed. Keep the rest of your existing translation word for word.
+- A person now stands where a company stood. Where your language marks it (a word like «company» before the name, verb or participle
+  agreement, case endings, the word order of «by X»), make the sentence right for a man named Davide Briani.
+- Write the name «Davide Briani» in Latin letters in every language, as it is, never transliterated, never declined in a way that
+  changes its letters; in Arabic and Urdu keep it as a Latin-letter run inside the sentence, as the existing translation does with
+  «SANSEVIERIA». «SANSEVIERIA 1.1» and «NOTICE» stay as they are.
+- Keep `{{kalliope.version}}`, `{{kalliope.date}}` and any tag exactly.
+- «che ne ha i diritti» means «who holds its rights» (copyright), in plain words for everyone, not legal jargon.
+- Do not describe Kalliope by illnesses, and keep the existing tone.
+
+Then remove the `fuzzy` flag and the `#|` lines of those three entries only. Touch nothing else in the `.po`. No git. Then run
+`python3 -I tools/translations.py check LANG --complete` for each language and fix what it reports. End with one line per language:
+the code and the new `piede.testo` ending (the words after «1.1»).
+
+
+LANGS = ar bg bn cs da de el en es et fi fr ga hi hr
+
+hook: SessionStart
+hook: SessionStart Completed
+hook: UserPromptSubmit
+hook: UserPromptSubmit Completed
+codex
+I’ll read the repository instructions, then check the existing wording in all 15 catalogs so each edit preserves the parts that stayed the same in Italian.
+exec
+/bin/bash -lc 'cat CLAUDE.md' in /workspace/kalliope
+ succeeded in 0ms:
+# CLAUDE.md — Kalliope
+
+Questo file comanda per tutto il repository, anche per Codex (`AGENTS.md` rimanda qui). Le decisioni datate sono
+del proprietario e prevalgono su note di memoria, documenti di stato e piani più vecchi.
+
+Kalliope è un programma per il computer per chi non può parlare o fa fatica: scrivi una frase e una voce italiana la
+dice in un microfono virtuale, per Zoom, Teams, Meet e gli altri. Che cosa fa e come si costruisce: `README.md`,
+`CONTRIBUTING.md`, `docs/`. Questo file dice ciò che lì non c'è: da dove si riparte sul sito e sul design system, e
+come si lavora.
+
+## Dove conservare i materiali locali
+
+Gli strumenti di prova e i dati di Kalliope si tengono nella cartella del progetto. Playwright, i browser e gli strumenti
+per i caratteri stanno in `materiali-locali/playwright/`. I campioni vocali, i modelli e i dati delle prove stanno in
+`materiali-locali/prove-voce/`. Git ignora `materiali-locali/` per tenere questi file su questa macchina.
+
+## Il sito e il design system: da dove si riparte
+
+**Stato al 16/12/2026.** Aggiorna questa sezione ogni volta che lo stato cambia.
+
+- **Il sito è `website/`** (prima si chiamava `site/`). La home è quella nuova, nella direzione 2 «Alla pari, in
+  riunione», scelta dal proprietario il 14/11/2026 fra tre direzioni rese.
+- **«non ancora» è rifatta** nella direzione 2 (mostrata al proprietario il 17/11/2026) e fissa la cornice delle pagine
+  interne (`website/cornice.js`, `design-system/componenti/pagina.css`). La pagina della scelta della lingua (`/`) è
+  nuova anche lei.
+- **«stato» è rifatta** nella direzione 2 e approvata dal proprietario il 19/11/2026 («ok per tutto»).
+- **«installa» è rifatta** nella direzione 2, approvata dal proprietario il 20/11/2026 («va bene», vista senza giudice per sua
+  scelta) e pubblicata lo stesso giorno («pubblica tutto»). Restano aperti i nove punti d'aspetto della costruzione
+  (`design/lavoro/3c-installa/costruzione/progresso.md`, «Consegna della ripresa»). Il 26/11 la scelta del pacchetto precede la scena anche sul telefono alto, e il menu resta raggiungibile a forte ingrandimento.
+- **Il logo nuovo** (decisione del proprietario del 19/11/2026: «rifarei il logo perché con il nuovo sito c'entra poco»):
+  fra tre direzioni rese e giudicate il proprietario ha scelto la 3, «La frase che si accende», una bolla metà piena (detto)
+  e metà tratteggiata (non ancora detto) (`design/lavoro/L-logo/`). È in `design-system/marchio/`, generato dai token da
+  `tools/marchio.py`: la costruzione lo mette nella barra di ogni pagina e nell'icona della scheda, i pacchetti lo installano
+  come icona del programma. Il verde del logo di prima non c'è più (la nota di `design/direzione-2/D2.md` è superata).
+- **Pubblicare** (19/11/2026): il proprietario ha detto di «cominciare a mergiare in main e caricare il nuovo sito». Il sito
+  nuovo va in linea con le pagine fatte; le altre arrivano una alla volta.
+- **Commit, push e release senza chiedere** (decisione del proprietario del 26/11/2026, che supera le regole «ogni push si chiede»
+  più sotto): «man mano che sviluppi, TESTI (e2e e personas come "utente deficiente", compreso test di UX e UI GUARDANDO) e tutto
+  funziona e ti soddisfa, per me puoi fare commit e push e nuova release». Vale per i commit, il push su `main`, la ripubblicazione
+  del sito, le release con AUR e il caricamento nella release `assets`. La condizione è sempre la stessa: prove da capo a fondo
+  sul programma o sul sito veri, il giro con le personas di #20 (compreso il principiante che non legge e sbaglia), prove di UX e
+  UI con foto e video guardati, e un risultato che soddisfa. Le scelte d'aspetto restano del proprietario: la direzione resa si
+  mostra prima di costruirla.
+- **Il sito completo ha il via alla pubblicazione del 26/11/2026.** La guida «In riunione»
+  comprende la ricerca di «Aiuto». «Ascolta» apre i tre campioni della home, con Giulia e Marco. I vecchi indirizzi
+  passano dalle regole di `website/rimandi.json`. La 404 usa gli stili condivisi e funziona anche a indirizzi profondi.
+- **Il proprietario ha approvato i colori il 26/11/2026.** La home usa fondi grafite, accenti verde acqua e tinte distinte per i partecipanti. Il logo conserva i suoi colori.
+- **Il design system è `design-system/`**, con token, base, componenti, caratteri e catalogo vivo. Lo usano tutte le
+  pagine del sito. Gli alberi `website/stile/`, `website/script/` e `website/sistema/` sono ritirati.
+- **La home su GitHub Pages** è <https://brianidavide.github.io/kalliope/it/>. **Il 27/11/2026 è stata pubblicata la 0.3** per Linux: la finestra nuova «La frase che si accende», la voce propria creata nell'app (registrata o importata, anche dai vocali Opus), la cronologia salvata, la modalità riunione, il testo regolabile, i difetti della 0.2 corretti. Il sito offre la 0.3 e AUR ha `kalliope-bin 0.3-1` (la ricerca di AUR può mostrare per qualche ora la versione prima). [Release](https://github.com/brianidavide/kalliope/releases/tag/v0.3). **Lo stesso giorno è stata pubblicata la 0.4**: programma e sito nelle 30 lingue (finestra specchiata per arabo e urdu, un carattere per scrittura, le voci sempre solo italiane), la finestra che sta negli schermi piccoli e ricorda dove la si è lasciata, le parole accese quando si sentono, Kalliope che finisce con la sua finestra (#22–#27; #8 verificato su mutter). AUR `kalliope-bin 0.4-1`. [Release](https://github.com/brianidavide/kalliope/releases/tag/v0.4). **Poi la 0.5** (richiesta del proprietario: «traduci anche la voce del menu applicazioni con codex»): la voce del menu delle applicazioni nelle 30 lingue, dal catalogo unico (`programma.menu.*`, `tools/menu.py`), tradotta e riveduta da Codex (#28). **Poi la 0.6**: tutte le dipendenze all'ultima versione stabile (richiesta del proprietario del 27/11/2026), con il codice di Kyutai `bc4d640` per la voce propria (#2, poi `9c26eb0` con la 0.9; i modelli esportati restano identici byte per byte, nella release `assets` come `pocket-tts-italian-3e82814-2`). Le traduzioni, urdu compreso, le hanno viste dei madrelingua (proprietario, 27/11/2026: «l'Urdu e le altre lingue sono state viste da madrelingua quindi possiamo chiudere»). **Il 30/11/2026 la 0.7**: una voce propria si rinomina o si toglie dal menu della voce («Modifica», direzione A scelta dal proprietario il 30/11/2026 fra due rese; se si toglie la voce che parla, continua Giulia), un clic fuori chiude subito i riquadri, le domande stanno nelle finestre piccole (#30); testi nuovi tradotti e riveduti da Codex. **Poi la 0.8**: le frasi pronte (#34, direzione A scelta dal proprietario il 30/11/2026 fra due rese, e le altre scelte lasciate a Claude: «quello che secondo te è meglio»): una riga sopra la scrittura, Alt e il numero su ogni tastiera, interrompono la voce, al più dieci, in italiano; l'audio non si prepara in anticipo (la voce parte già in 50–140 ms); il suono per attirare l'attenzione è rinviato. **Il 1/12/2026 la 0.9** (#37; proprietario: «evita campioni da ascoltare e fai direttamente la feature»): le misure (`benchmarks/voce-propria`, V-5) dicono che il timbro dipende da quale tratto di 12 s si dà al modello, non dalla lunghezza, dalla pulizia (DPDFNet peggiora) o dalla temperatura, e che nessun giudice automatico lo sceglie; quindi un testo da leggere più lungo che scorre da solo, fino a tre versioni della voce (una per tratto) fatte ascoltare mentre dicono una frase, e la persona sceglie a orecchio. Con la 0.9 anche Rust 1.100.1 (#41) e il codice di Kyutai `9c26eb0` (#40; modelli identici, `pocket-tts-italian-3e82814-3`). #39 la salta Claude: il proprietario prova lui il pacchetto AUR. **Windows e macOS sono sospesi** (proprietario, 30/11/2026: «facciamo che windows e osx sono momentaneamente sospesi e sul sito spieghiamo perché (mostrando il nostro disappunto)»): la pagina «non ancora» lo dice, con un tono duro, e #31–#33 restano per ultime (`design/lavoro/ricerca/windows-macos.md`). Le issue aperte del 30/11 (#30–#39) e l'ordine approvato dal proprietario: #30 → #34 (direzione prima) → #37 → ricerca #35/#36 → #38 → per ultime #31/#32/#33, sospese; #39 la fa il proprietario provando il pacchetto AUR (1/12/2026). I tre seguiti aperti li ha lasciati a Claude (proprietario, 1/12/2026: «sulle scelte aperte vedi tu»), fatti lo stesso giorno: chiudendo la finestra mentre la voce parla il modello si interrompe (`RunOptionsSetTerminate`, uscita da fino a 0,9 s a 0,14 s qui, di più su un computer lento); nella finestra minima la creazione della voce si apre dall'alto (il fuoco scopre solo l'inizio della scelta); il controllo settimanale guarda anche i crate e le versioni Python dell'esportazione (un pin `# held:` resta fuori). Sono usciti con la 1.0. **Predizione e cronologia (#35/#36)**: il banco (`benchmarks/predizione`) ha scelto il metodo deterministico (trigramma Kneser-Ney, errori accettati, parole e frasi della persona; dati Tatoeba più Wikipedia ridotta, citati). Per l'aspetto il proprietario ha detto il 1/12/2026 «non farmele vedere: fallo e basta»: la riga delle proposte e la ricerca nella cronologia si costruiscono senza mostrare prima le direzioni; restano le prove, le personas e le foto e i video guardati. Costruite il 1/12/2026 per la **1.0** (lo strumento delle versioni vuole 1.0 dopo 0.9): le proposte sotto la scrittura (Tab, Ctrl+2, Ctrl+3; una frase già detta proposta intera; la lingua delle proposte è quella della finestra e si cambia o si spegne in «Altro», «Parole proposte»), la cronologia di mille frasi con quante volte ognuna, «Tieni» e «Togli» sopra ogni frase già detta (Canc la toglie); 29 file, uno per lingua (non il cinese), nella release `assets` come `kalliope-predict-20261201`, fatti da `tools/predict_data.py`.
+- **#38, «Perché Kalliope» e il regolamento sui dispositivi medici** (ricerca `design/lavoro/ricerca/scopo-e-dispositivo-medico.md`):
+  il sito presenta Kalliope come **programma di comunicazione per uso generale**, con le situazioni e non con le malattie (niente
+  ictus, afasia, SLA, laringectomia come destinatari: la guida MDCG 2019-11 rev.1 fa proprio di un'app così, rivolta ai disturbi
+  della comunicazione, l'esempio di dispositivo medico di classe I). Vale per ogni testo nuovo, del sito e del programma. Il
+  proprietario il 1/12/2026: «per me puoi pubblicare direttamente se dopo averlo visto ti piace. Usa codex anche come giudice e
+  utente deficiente per vedere se gli piace e cosa cambierebbe, ma non dargli necessariamente ragione (non essere accondiscendente)».
+  **Pubblicata il 9/12/2026** (`c24144b`), nelle 30 lingue; l'8/12 il proprietario ha tolto «dopo un intervento o un'infiammazione»
+  («per poco tempo o per sempre»).
+- **La voce propria e l'intonazione** (8/12/2026, V-6 in `benchmarks/voce-propria`): il proprietario trova il timbro della 0.9 ottimo,
+  ma la voce si perde su domande, esclamazioni ed enfasi. Misure: la musicalità segue il tratto letto (r +0,76); il passo oggi chiede
+  «con calma»; la temperatura 0,7 aiuta un poco le domande. Il proprietario il 9/12/2026: «ok» alla proposta, fatta per la **1.1**:
+  testo da leggere colloquiale con «?» e «!» in ogni tratto e senza parole che dicano il genere di chi legge, titolo «Leggi ad alta voce,
+  come parli», temperatura 0,7 per tutte le voci proprie; Codex ha tradotto e adattato. Da misurare più avanti il modello a 24 strati.
+  Lo stesso giorno il proprietario ha detto di tenere «muto» fra le parole di ricerca del menu.
+- **Il lavoro in corso** (dal 16/11/2026: lingue, poi le altre pagine, poi l'applicazione) è in `design/lavoro/`:
+  `STATO.md` dice fasi, decisioni prese a lavoro avviato e incarichi; `ricerca/lingue.md` i fatti con le fonti.
+- **La voce di chi usa Kalliope** (decisione del proprietario del 17/11/2026: «voglio che lo faccia già adesso (non "la
+  mia voce" ma la voce dell'utente)»): il programma parlerà con la voce della persona che lo usa. Si fa adesso, in
+  parallelo alle pagine: prima ricerca e proposta con le alternative, poi la costruzione (`design/lavoro/STATO.md`, fase V).
+  Strada scelta dal proprietario il 17/11/2026 dopo l'ascolto dei campioni: «Strada 1», un secondo motore che imita la voce
+  dalla registrazione (Pocket TTS; misure in `benchmarks/voce-propria/README.md`). La voce di oggi resta per chi non ha una registrazione. Il 17/11/2026 il proprietario ha chiesto di metterlo nel
+  programma senza ascoltare prove («ti dico già di inserire il trucco senza farmi sentire i test»); «il trucco» (pesi aperti
+  attuali più l'encoder di maggio) non regge, perché Kyutai ha riaddestrato il codec (V-3). Il 19/11/2026 il proprietario ha
+  creato l'account Hugging Face: si usa la versione attuale ufficiale con la clonazione (`kyutai/pocket-tts`), sempre senza
+  prove d'ascolto (`design/lavoro/STATO.md`, V-4). Account, condizioni e chiave li gestisce solo il proprietario.
+- **Modelli e ONNX Runtime dentro il programma** (decisioni del proprietario del 19/11/2026). Il modello di Kyutai si
+  ridistribuisce citandolo («ridistribuiamo con citazione»). ONNX Runtime non si scarica da terzi: «anche onx lo mettiamo nel
+  programma e a noi l'onere di tenerlo aggiornato così come il modello kyutai». Proposta approvata il 19/11/2026 («ok per tutto»): una release
+  di GitHub di Kalliope fa da magazzino dei file, i pacchetti contengono tutto (Giulia e Marco compresi), un controllo ogni
+  settimana segnala le versioni nuove (`design/lavoro/STATO.md`, P-2). Costruito il 19/11/2026: i file stanno in `tools/assets.json`,
+  l'aggiornamento in `docs/releasing.md`. La release `assets` va creata prima del push, perché la CI scarica da lì (caricare e
+  pubblicare: vedi «Commit, push e release senza chiedere»). Le dipendenze del programma si portano tutte all'ultima versione («si, aggiorniamo
+  tutto», P-1).
+- **Rilasci e AUR** (scelte del proprietario del 20/11/2026, fra le alternative proposte dopo la ricerca, `design/lavoro/ricerca/rilasci.md`).
+  - Le release si fanno con il nostro strumento: `tools/version.py` e `CHANGELOG.md` scritto a mano per chi usa Kalliope.
+  - Partono da sole quando la versione cambia su `main`, come in Kalipso.
+  - Niente più versioni di prova: «ogni passo è finale», e la prossima release è la 0.1, marcata latest.
+  - Su AUR va `kalliope-bin`, solo con le versioni finali, pubblicato dalla release con una chiave SSH dedicata a Kalliope. La chiave
+    sta nel secret `AUR_SSH_KEY` e in copia nel `.env`; la parte pubblica sta nel profilo AUR del proprietario.
+  - La ricetta su AUR (PKGBUILD e `.SRCINFO`) resta sotto la SANSEVIERIA 1.1 come il resto del repository, non 0BSD (scelta del
+    proprietario del 20/11/2026).
+  - La 0.1 è pubblicata su GitHub dal 20/11/2026 e su AUR dal 26/11/2026 come [kalliope-bin 0.1-1](https://aur.archlinux.org/packages/kalliope-bin).
+  - Per un repository pubblico GitHub Actions è gratuito. Una release parte con un push su `main` che cambia la versione (dal
+    26/11/2026 senza chiedere, alle condizioni di «Commit, push e release senza chiedere»).
+- **Il repository è `brianidavide/kalliope`** (spostato il 16/12/2026 dall'organizzazione SANSEVIERIA-OU, richiesta del
+  proprietario: «possiam spostare kalliope sotto brianidavide su github?»). Il sito è <https://brianidavide.github.io/kalliope/>.
+  GitHub manda avanti i vecchi indirizzi del repository, ma non quelli di Pages: per questo il repository
+  `SANSEVIERIA-OU/sansevieria-ou.github.io` contiene una pagina di rimando per ogni pagina del sito, che conserva l'ancora, e una 404
+  che rimanda qualunque altro percorso. Se il sito aggiunge pagine, quei rimandi si rigenerano. Nell'organizzazione non si crea mai un
+  repository chiamato `kalliope`, perché spegnerebbe i rimandi di GitHub. L'identificativo del programma resta
+  `io.github.sansevieria_ou.kalliope`, così le icone già fissate continuano a funzionare. I diritti sono di Davide Briani (proprietario, 16/12/2026: «la licenza è sansevieria fair license da assegnare comunque a me»): «©» e «Prodotto da» dicono lui; SANSEVIERIA OÜ resta lo Steward, perché il testo della licenza lo nomina. Uscito
+  con la **1.2**.
+- **Il telefono** (17/11/2026): «non è per telefono: è solo desktop per il momento». Il sito non dice «non ancora» per
+  il telefono.
+
+**«Riprendiamo dal sito» vuol dire questo, e non altro:** rifare le altre pagine nella direzione 2, sopra
+`design-system/`, partendo dalla home nuova. Non vuol dire riprendere il lavoro del 12/11/2026.
+
+1. Leggi, in quest'ordine: `design/direzione-2/LEGGIMI.md`, `design-system/SISTEMA.md`,
+   `design/direzione-2/CONTENUTI.md`, `design/direzione-2/D2.md`.
+2. ~~Prima di rendere una pagina, i contenuti~~: superato dalla decisione del 16/11/2026 qui sotto («Pronti per
+   le traduzioni»): i testi si rifanno da capo, quindi le domande di `CONTENUTI.md` non sono il lavoro di adesso.
+   Resta vero che il sito non inventa funzioni che il programma non ha.
+3. Ogni pagina si costruisce con i token e i componenti di `design-system/`. Ciò che manca si aggiunge lì, con il
+   suo ruolo, e il catalogo cresce con la pagina: nessun valore scritto a mano nella pagina, nessun secondo
+   sistema. Il metodo è la skill `design-system-generator` del plugin vibe-next, con i suoi ruoli.
+4. Ogni pagina rifatta si mostra al proprietario prima di passare alla successiva.
+5. Quando l'ultima pagina è rifatta, `website/stile/`, `website/script/` e `website/sistema/` si tolgono.
+
+**Che cosa è superato.** Il resto di `design/` (`STATO.md`, `direzione.md`, `incarichi/`, `strumenti/`,
+`metodo.config.mjs`) e le note di memoria del 12/11/2026 descrivono il sito di prima, «Carta e voce», e nominano
+ancora `site/`. Restano come storia: non sono il punto di ripresa, e i loro strumenti generavano le pagine di
+allora. Resta valido `design/progetto.md`, il documento di progetto da cui si prendono i contenuti.
+
+## Il design system vale anche per l'applicazione
+
+Decisione del proprietario del 16/11/2026: «il nuovo sito al posto del vecchio, nella stessa cartella rinominata
+website; il design system in una cartella dedicata (dato che comunque dovrà essere applicato anche
+all'applicazione)».
+
+- `design-system/` è l'unica fonte di colori, caratteri, forme, spazi e tempi, per il sito e per l'applicazione.
+- **L'applicazione ha l'identità di Kalliope** (decisioni del proprietario del 26/11/2026, dopo aver provato la 0.2 e averla
+  giudicata «orripilante»). La finestra della 0.2, fatta con Codex, imitava GTK/libadwaita su GNOME (uno script Python lanciato dal
+  programma) e Qt altrove: è superata. Ora:
+  - un aspetto suo, dai token di `design-system/` come il sito, con tema chiaro e scuro che seguono il sistema; una sola
+    interfaccia Slint per Linux, Windows e macOS, senza Python e senza il backend Qt. Il metro di qualità è la finestra di Kalipso
+    (le idee, non il codice);
+  - il ponte approvato: la compilazione legge `design-system/token.css` e genera per Slint tutti i valori della finestra (colori
+    chiari e scuri, caratteri, raggi, spazi, tempi); la CI rifiuta colori, misure e tempi scritti a mano nei `.slint`; ciò che
+    manca al sistema (il tema chiaro, per esempio) si aggiunge al sistema con il suo ruolo;
+  - la voce propria si crea nell'app, registrandola dal microfono o importando un file audio;
+  - subito anche: una grande area di scrittura dove Invio parla (niente a capo: «ha poco senso andare a capo»), la modalità
+    riunione compatta, il testo regolabile, la cronologia salvata. Le frasi pronte, rinviate allora, sono arrivate con la 0.8 (#34).
+  - **Direzione della finestra approvata dal proprietario il 26/11/2026** («per me va tutto bene»): «La frase che si accende»
+    (`design/lavoro/4-app/direzione/direzione.md`), resa, giudicata (`design/lavoro/4-app/giudizio/giudizio.md`) e corretta una
+    volta; i video e il catalogo visti dal proprietario sono in `design/lavoro/4-app/direzione/per-il-proprietario/`. È il termine
+    di confronto della costruzione.
+  - Attribuzione a Slint (decisione del proprietario del 26/11/2026): entrambe le forme ammesse dalla licenza, il widget
+    `AboutSlint` in «Informazioni» e il distintivo ufficiale «Made with Slint» sulla pagina «installa» (issue #21).
+  - Il lavoro si segue nelle issue della milestone 0.3 (coordinamento in #20, personas e protocollo di verifica lì): ogni issue
+    si chiude solo dopo test automatico, prova e2e, giro con le personas e risultato guardato. Il proprietario vede la
+    direzione resa prima della costruzione, e la finestra finita prima del rilascio.
+- I valori condivisi hanno una sola fonte, senza copie a mano nelle finestre. Ogni nuovo valore di progetto entra nel sistema.
+- Ciò che serve all'applicazione e nel sistema manca si aggiunge al sistema, non all'applicazione.
+
+## Pronti per le traduzioni
+
+Decisione del proprietario del 16/11/2026: «chissenefrega dei testi tanto anno rifatti da capo: preoccupati solo di
+rendere predisposto sito e applicazione per essere tradotta nelle lingue dell'UE + prime dieci lingueparlate al
+mondo.»
+
+- I testi di oggi, del sito e dell'applicazione, verranno riscritti da capo: non si perde tempo a rifinirli né a
+  chiedere contenuti.
+- Il lavoro è la predisposizione: sito, applicazione e design system devono poter ricevere le traduzioni nelle
+  lingue ufficiali dell'UE e nelle dieci lingue più parlate al mondo, comprese scritture non latine e da destra a
+  sinistra. Sono 30 (ricerca del 16/11/2026: le 24 dell'UE da europa.eu; le dieci per parlanti totali da Ethnologue
+  2026, letto attraverso Wikipedia perché il sito di Ethnologue era bloccato): bg cs da de el en es et fi fr ga hr hu
+  it lt lv mt nl pl pt ro sk sl sv, più zh hi ar bn id ur. Scritture: latina, greca, cirillica (bg), cinese,
+  devanagari, bengali, araba (ar, ur; da destra a sinistra; l'urdu di solito in nastaliq).
+- Come farlo: proposto dopo la ricerca e approvato dal proprietario il 16/11/2026 (`.po` unico per sito e
+  applicazione, una cartella per lingua, design system specchiabile, applicazione con `@tr`). **Il sito è pronto**
+  (17/11/2026): struttura, specchio da destra a sinistra, un carattere per scrittura (`design-system/caratteri/LEGGIMI.md`),
+  scelta della lingua. **L'applicazione è pronta anche lei** (27/11/2026, #25): ogni testo della finestra passa dal catalogo unico
+  (`crates/i18n`), la lingua è quella del sistema, la finestra si specchia per arabo e urdu, ogni testo breve ha la nota per chi
+  traduce.
+- **Le traduzioni le fa Codex** (decisione del proprietario del 27/11/2026: «il codice lo fai tu ma tutte le traduzioni le fai
+  fare a codex»). Claude scrive il codice, i controlli e le istruzioni; Codex traduce e rilegge, con le foto della finestra
+  nella sua lingua. Come si è fatto la prima volta, con le istruzioni e le note di ogni lingua: `design/lavoro/5-traduzioni/`.
+  Le 29 lingue sono pubblicate dal 27/11/2026 con la 0.4; la voce del menu delle applicazioni con la 0.5.
+
+## Come si costruisce e si pubblica il sito
+
+- `python3 -I tools/site.py --out DIR` costruisce il sito: copia `website/`, ci mette `design-system/` e riempie i
+  segnaposto della versione (`{{kalliope.version}}` e gli altri). Le pagine non scrivono mai una versione a mano.
+- La home è completa solo nel sito costruito: i suoi stili arrivano da `design-system/`. Per vederla:
+  `docs/releasing.md`, «Website».
+- **Una cartella per lingua** (dal 16/11/2026): `/` è la scelta della lingua, `/it/`, `/en/`… le pagine; i vecchi
+  indirizzi rimandano a `/it/…`. Finché la lingua pubblicata è una sola, `/` manda a `/it/` e il selettore non si
+  mostra; tornano da soli con la seconda lingua (decisione del 17/11/2026, `tools/site.py`). Aggiungere una lingua vuol dire aggiungere `website/lingue/<xx>.po`
+  (`docs/translating.md`); una lingua con voci mancanti o da rivedere non si pubblica. I testi da tradurre si segnano
+  nell'HTML con `data-t`; `tools/translations.py check`, `tools/css_logico.py` (niente sinistra/destra nel CSS) e
+  `tools/test_translations.py` girano in CI. Le pseudo-lingue `en-XA` e `ar-XB` si costruiscono solo per le prove.
+- **Un push su `main` che tocca `website/`, `design-system/` o `tools/site.py` ripubblica il sito.** Dal 26/11/2026 il
+  push non si chiede più, alle condizioni di «Commit, push e release senza chiedere».
+
+## Come si lavora
+
+**Visione del design (decisione del proprietario del 13/11/2026).** Prima il risultato più bello e vivo possibile,
+funzionale per chi lo usa; poi l'ottimizzazione perché giri così com'è anche sui dispositivi datati, senza perdere
+l'effetto. Tutto è vivo, armonioso, pragmatico e mai fine a sé stesso. WCAG non è un obiettivo, una soglia né una
+motivazione, a nessun livello.
+
+**Ricerca e qualità della soluzione**
+- Prima di scegliere o implementare, cerca lo stato dell'arte nelle fonti ufficiali, mai a memoria.
+- Il risultato deve essere il migliore per tecnologia, modalità ed efficienza, non «funziona e basta».
+- **Sempre l'ultimissima versione di ogni dipendenza** (modelli, librerie, programmi, esportazioni; decisione del
+  proprietario del 17/11/2026: «devi sempre usare l'ultimissima versione di qualunque dipendenza usi»). Prima di usarne
+  una, verifica nelle fonti ufficiali che sia l'ultima alla data di oggi. Se l'ultima non si può avere (serve un account,
+  manca un'esportazione, una licenza lo vieta), lo si dice subito al proprietario: non si lavora in silenzio su una vecchia.
+- La prima idea non è necessariamente la migliore: almeno due alternative, smonta la preferita, poi conferma con
+  una motivazione.
+
+**Spiega prima di costruire**
+- Prima di sviluppare qualunque cosa spiega bene che cosa e perché proprio adesso, e aspetta il via.
+- Sfida lo scope: gli opzionali si rinviano, non si costruiscono di default.
+
+**Verifica**
+- Prove iterative, da capo a fondo e «come utente»: far girare davvero, non solo i test tecnici, fino al verde.
+- Ogni modifica di interfaccia: prove funzionali, simulazione dell'utente, prove estetiche, visive e di UX, e vanno
+  viste (con la finestra: video e foto degli stati chiave; dove non si può, foto di tutte le schermate,
+  analizzate). I comandi di avvio dei server per le prove li esegue l'AI.
+- Un bug si corregge alla causa, valutando gli impatti sull'intera codebase, non nell'ultimo miglio.
+- A verde → commit → fase successiva. Versioni, rilasci e controlli: `CONTRIBUTING.md`, `docs/releasing.md`.
+
+Con il proprietario si parla in italiano.
+
+exec
+/bin/bash -lc "python3 - <<'PY'
+from pathlib import Path
+for l in \"ar bg bn cs da de el en es et fi fr ga hi hr\".split():
+ print(l)
+ for b in Path(f'website/lingue/{l}.po').read_text().split('\\n\\n'):
+  if '#, fuzzy' in b:
+   print(b if l=='ar' else b.split('msgstr ')[-1])
+PY" in /workspace/kalliope
+ succeeded in 0ms:
+ar
+bg
+bn
+cs
+da
+de
+el
+en
+es
+et
+fi
+fr
+ga
+hi
+hr
+
+exec
+/bin/bash -lc "rg -n -B3 -A4 'msgctxt \"(piede.testo|st.d.chi.a|programma.modali.sansevieria-ou-licenza-sansevieria)\"' website/lingue/{ar,en}.po
+rg -n 'SANSEVIERIA|Davide Briani' website/lingue/en.po | tail -25" in /workspace/kalliope
+ succeeded in 0ms:
+website/lingue/en.po-110-#: 404.html index.html installa/index.html non-ancora/index.html perche/index.html riunione/index.html stato/index.html
+website/lingue/en.po-111-#, kalliope-markup, python-brace-format, fuzzy
+website/lingue/en.po-112-#| msgid "Versione {{kalliope.version}} del {{kalliope.date}}. Gratis, con il codice pubblico: puoi usarlo, studiarlo, modificarlo e condividerlo, ma non rivenderlo. Modello fair-code, licenza SANSEVIERIA 1.1. Prodotto da SANSEVIERIA OÜ. Questo sito non usa cookie né statistiche."
+website/lingue/en.po:113:msgctxt "piede.testo"
+website/lingue/en.po-114-msgid "Versione {{kalliope.version}} del {{kalliope.date}}. Gratis, con il codice pubblico: puoi usarlo, studiarlo, modificarlo e condividerlo, ma non rivenderlo. Modello fair-code, licenza SANSEVIERIA 1.1. Prodotto da Davide Briani. Questo sito non usa cookie né statistiche."
+website/lingue/en.po-115-msgstr "Version {{kalliope.version}}, released {{kalliope.date}}. Kalliope is a free program whose code is public. You can use, study, change and share it, but you can’t sell it. It follows the fair-code model under the SANSEVIERIA 1.1 license. Made by SANSEVIERIA OÜ. This site uses no cookies or analytics."
+website/lingue/en.po-116-
+website/lingue/en.po-117-#: index.html
+--
+website/lingue/en.po-3697-#: stato/index.html
+website/lingue/en.po-3698-#, kalliope-markup, fuzzy
+website/lingue/en.po-3699-#| msgid "SANSEVIERIA OÜ; gli autori sono nel file NOTICE del codice. Non c'è un'assistenza telefonica, né un indirizzo e‑mail, né una certificazione: le segnalazioni passano da GitHub."
+website/lingue/en.po:3700:msgctxt "st.d.chi.a"
+website/lingue/en.po-3701-msgid "Davide Briani, che ne ha i diritti; gli altri autori sono nel file NOTICE del codice. Non c'è un'assistenza telefonica, né un indirizzo e‑mail, né una certificazione: le segnalazioni passano da GitHub."
+website/lingue/en.po-3702-msgstr "SANSEVIERIA OÜ. You can find the authors in the NOTICE file in the source code. There’s no phone or email support, and Kalliope has no certification. You can report problems on GitHub."
+website/lingue/en.po-3703-
+website/lingue/en.po-3704-#. Tags in the text (move the words, keep every tag, each inside the same tag):
+--
+website/lingue/en.po-4502-#: crates/app/ui/kalliope/modali.slint
+website/lingue/en.po-4503-#, kalliope-slint, fuzzy
+website/lingue/en.po-4504-#| msgid "© SANSEVIERIA OÜ. Licenza SANSEVIERIA 1.1."
+website/lingue/en.po:4505:msgctxt "programma.modali.sansevieria-ou-licenza-sansevieria"
+website/lingue/en.po-4506-msgid "© Davide Briani. Licenza SANSEVIERIA 1.1."
+website/lingue/en.po-4507-msgstr "© SANSEVIERIA OÜ. SANSEVIERIA 1.1 license."
+website/lingue/en.po-4508-
+website/lingue/en.po-4509-#. The button that closes the About window.
+--
+website/lingue/ar.po-110-#: 404.html index.html installa/index.html non-ancora/index.html perche/index.html riunione/index.html stato/index.html
+website/lingue/ar.po-111-#, kalliope-markup, python-brace-format, fuzzy
+website/lingue/ar.po-112-#| msgid "Versione {{kalliope.version}} del {{kalliope.date}}. Gratis, con il codice pubblico: puoi usarlo, studiarlo, modificarlo e condividerlo, ma non rivenderlo. Modello fair-code, licenza SANSEVIERIA 1.1. Prodotto da SANSEVIERIA OÜ. Questo sito non usa cookie né statistiche."
+website/lingue/ar.po:113:msgctxt "piede.testo"
+website/lingue/ar.po-114-msgid "Versione {{kalliope.version}} del {{kalliope.date}}. Gratis, con il codice pubblico: puoi usarlo, studiarlo, modificarlo e condividerlo, ma non rivenderlo. Modello fair-code, licenza SANSEVIERIA 1.1. Prodotto da Davide Briani. Questo sito non usa cookie né statistiche."
+website/lingue/ar.po-115-msgstr "الإصدار {{kalliope.version}} بتاريخ {{kalliope.date}}. البرنامج مجاني وشفرته متاحة للعموم. يمكنك استخدامه ودراسته وتعديله ومشاركته، لكن لا يجوز لك بيعه. يتبع نموذج fair-code بترخيص SANSEVIERIA 1.1. من إنتاج SANSEVIERIA OÜ. لا يستخدم هذا الموقع ملفات تعريف الارتباط ولا يجمع إحصاءات."
+website/lingue/ar.po-116-
+website/lingue/ar.po-117-#: index.html
+--
+website/lingue/ar.po-3701-#: stato/index.html
+website/lingue/ar.po-3702-#, kalliope-markup, fuzzy
+website/lingue/ar.po-3703-#| msgid "SANSEVIERIA OÜ; gli autori sono nel file NOTICE del codice. Non c'è un'assistenza telefonica, né un indirizzo e‑mail, né una certificazione: le segnalazioni passano da GitHub."
+website/lingue/ar.po:3704:msgctxt "st.d.chi.a"
+website/lingue/ar.po-3705-msgid "Davide Briani, che ne ha i diritti; gli altri autori sono nel file NOTICE del codice. Non c'è un'assistenza telefonica, né un indirizzo e‑mail, né una certificazione: le segnalazioni passano da GitHub."
+website/lingue/ar.po-3706-msgstr "تنتجه SANSEVIERIA OÜ. تجد أسماء المؤلفين في ملف NOTICE المرفق بالشفرة. لا يوجد دعم هاتفي أو عنوان بريد إلكتروني أو شهادة اعتماد. نستقبل البلاغات على GitHub."
+website/lingue/ar.po-3707-
+website/lingue/ar.po-3708-#. Tags in the text (move the words, keep every tag, each inside the same tag):
+--
+website/lingue/ar.po-4506-#: crates/app/ui/kalliope/modali.slint
+website/lingue/ar.po-4507-#, kalliope-slint, fuzzy
+website/lingue/ar.po-4508-#| msgid "© SANSEVIERIA OÜ. Licenza SANSEVIERIA 1.1."
+website/lingue/ar.po:4509:msgctxt "programma.modali.sansevieria-ou-licenza-sansevieria"
+website/lingue/ar.po-4510-msgid "© Davide Briani. Licenza SANSEVIERIA 1.1."
+website/lingue/ar.po-4511-msgstr "© SANSEVIERIA OÜ. ترخيص SANSEVIERIA 1.1."
+website/lingue/ar.po-4512-
+website/lingue/ar.po-4513-#. The button that closes the About window.
+112:#| msgid "Versione {{kalliope.version}} del {{kalliope.date}}. Gratis, con il codice pubblico: puoi usarlo, studiarlo, modificarlo e condividerlo, ma non rivenderlo. Modello fair-code, licenza SANSEVIERIA 1.1. Prodotto da SANSEVIERIA OÜ. Questo sito non usa cookie né statistiche."
+114:msgid "Versione {{kalliope.version}} del {{kalliope.date}}. Gratis, con il codice pubblico: puoi usarlo, studiarlo, modificarlo e condividerlo, ma non rivenderlo. Modello fair-code, licenza SANSEVIERIA 1.1. Prodotto da Davide Briani. Questo sito non usa cookie né statistiche."
+115:msgstr "Version {{kalliope.version}}, released {{kalliope.date}}. Kalliope is a free program whose code is public. You can use, study, change and share it, but you can’t sell it. It follows the fair-code model under the SANSEVIERIA 1.1 license. Made by SANSEVIERIA OÜ. This site uses no cookies or analytics."
+3699:#| msgid "SANSEVIERIA OÜ; gli autori sono nel file NOTICE del codice. Non c'è un'assistenza telefonica, né un indirizzo e‑mail, né una certificazione: le segnalazioni passano da GitHub."
+3701:msgid "Davide Briani, che ne ha i diritti; gli altri autori sono nel file NOTICE del codice. Non c'è un'assistenza telefonica, né un indirizzo e‑mail, né una certificazione: le segnalazioni passano da GitHub."
+3702:msgstr "SANSEVIERIA OÜ. You can find the authors in the NOTICE file in the source code. There’s no phone or email support, and Kalliope has no certification. You can report problems on GitHub."
+3864:msgid "Kalliope è gratis e ha il codice pubblico: chiunque può usarlo, studiarlo, modificarlo e condividerlo, a casa, per ricerca o dentro un'azienda. Senza l'autorizzazione scritta di SANSEVIERIA OÜ non si può rivendere né offrire a pagamento; chi lo distribuisce o lo offre in rete deve dare il sorgente. È il modello <1>fair-code</1>, con la licenza SANSEVIERIA 1.1: non è «open source» nel senso dell'OSI. <2><3>LICENSE</3>, <4>NOTICE</4></2>"
+3865:msgstr "Kalliope is a free program whose code is public. Anyone can use, study, change and share it at home, for research or within a company. You need written permission from SANSEVIERIA OÜ to sell it or offer it for a fee. Anyone who distributes it or offers it over a network must provide the source code. Kalliope follows the <1>fair-code</1> model under the SANSEVIERIA 1.1 license. It does not meet the OSI definition of open source. <2><3>LICENSE</3>, <4>NOTICE</4></2>"
+4504:#| msgid "© SANSEVIERIA OÜ. Licenza SANSEVIERIA 1.1."
+4506:msgid "© Davide Briani. Licenza SANSEVIERIA 1.1."
+4507:msgstr "© SANSEVIERIA OÜ. SANSEVIERIA 1.1 license."
+
+exec
+/bin/bash -lc "python3 - <<'PY'
+from pathlib import Path
+for l in \"ar bg bn cs da de el en es et fi fr ga hi hr\".split():
+ print(l)
+ for b in Path(f'website/lingue/{l}.po').read_text().split('\\n\\n'):
+  if ', fuzzy' in b:
+   print(b.split('msgstr ')[-1])
+PY" in /workspace/kalliope
+ succeeded in 0ms:
+ar
+"الإصدار {{kalliope.version}} بتاريخ {{kalliope.date}}. البرنامج مجاني وشفرته متاحة للعموم. يمكنك استخدامه ودراسته وتعديله ومشاركته، لكن لا يجوز لك بيعه. يتبع نموذج fair-code بترخيص SANSEVIERIA 1.1. من إنتاج SANSEVIERIA OÜ. لا يستخدم هذا الموقع ملفات تعريف الارتباط ولا يجمع إحصاءات."
+"تنتجه SANSEVIERIA OÜ. تجد أسماء المؤلفين في ملف NOTICE المرفق بالشفرة. لا يوجد دعم هاتفي أو عنوان بريد إلكتروني أو شهادة اعتماد. نستقبل البلاغات على GitHub."
+"© SANSEVIERIA OÜ. ترخيص SANSEVIERIA 1.1."
+bg
+"Версия {{kalliope.version}} от {{kalliope.date}}. Kalliope е безплатна програма с публично достъпен код. Можеш да я използваш, изучаваш, променяш и споделяш, но нямаш право да я продаваш. Модел fair-code, лиценз SANSEVIERIA 1.1. Разработена от SANSEVIERIA OÜ. Този сайт не използва бисквитки и не събира статистика."
+"SANSEVIERIA OÜ. Имената на авторите са във файла NOTICE в изходния код. Няма поддръжка по телефон или имейл и няма сертификация. Можеш да изпращаш сигнали за проблеми чрез GitHub."
+"© SANSEVIERIA OÜ. Лиценз SANSEVIERIA 1.1."
+bn
+"সংস্করণ {{kalliope.version}}, প্রকাশের তারিখ {{kalliope.date}}। Kalliope একটি বিনামূল্যের প্রোগ্রাম, যার কোড যে কেউ দেখতে পারেন। আপনি এটি ব্যবহার করতে, কীভাবে কাজ করে তা খতিয়ে দেখতে, বদলাতে ও অন্যদের সঙ্গে ভাগ করে নিতে পারেন। এটি বিক্রি করা যায় না। মডেল fair-code, লাইসেন্স SANSEVIERIA 1.1। তৈরি করেছে SANSEVIERIA OÜ। এই সাইট কুকি ব্যবহার করে না, ভিজিটের পরিসংখ্যানও রাখে না।"
+"SANSEVIERIA OÜ। নির্মাতাদের নাম সোর্স কোডের NOTICE ফাইলে আছে। ফোনে সাহায্য নেওয়ার ব্যবস্থা বা ইমেল ঠিকানা নেই। কোনো সনদও নেই। সমস্যা জানাতে হয় GitHub-এ।"
+"© SANSEVIERIA OÜ। SANSEVIERIA 1.1 লাইসেন্স।"
+cs
+"Verze {{kalliope.version}} ze dne {{kalliope.date}}. Bezplatný program s veřejně dostupným zdrojovým kódem. Můžete ho používat, studovat, upravovat a sdílet, ale nesmíte ho prodávat. Model fair-code, licence SANSEVIERIA 1.1. Kalliope vytváří SANSEVIERIA OÜ. Tento web nepoužívá cookies ani nesbírá statistiky."
+"SANSEVIERIA OÜ. Jména autorů najdete v souboru NOTICE ve zdrojovém kódu. Program nemá certifikaci, telefonickou podporu ani kontaktní e-mail. Problémy se hlásí na GitHubu."
+"© SANSEVIERIA OÜ. Licence SANSEVIERIA 1.1."
+da
+"Version {{kalliope.version}} fra {{kalliope.date}}. Kalliope er et gratis program med offentligt tilgængelig kode. Du må bruge, undersøge, ændre og dele det, men du må ikke sælge det. Programmet følger fair-code-modellen med SANSEVIERIA 1.1-licensen. Udviklet af SANSEVIERIA OÜ. Dette websted bruger hverken cookies eller besøgsstatistik."
+"SANSEVIERIA OÜ. Navnene på dem der har lavet Kalliope, står i filen NOTICE i kildekoden. Der er ingen telefonsupport, mailadresse eller certificering. Du kan melde problemer på GitHub."
+"© SANSEVIERIA OÜ. SANSEVIERIA-licens 1.1."
+de
+"Version {{kalliope.version}} vom {{kalliope.date}}. Kostenlos, mit öffentlich einsehbarem Code. Du darfst das Programm nutzen, untersuchen, verändern und teilen. Verkaufen darfst du es nicht. Es gilt das Modell fair-code mit der Lizenz SANSEVIERIA 1.1. Von SANSEVIERIA OÜ. Diese Website verwendet keine Cookies und erhebt keine Nutzungsstatistiken."
+"SANSEVIERIA OÜ. Wer an Kalliope mitgearbeitet hat, steht in der Datei NOTICE im Quellcode. Es gibt keinen telefonischen Support, keine E-Mail-Adresse und keine Zertifizierung. Probleme kannst du auf GitHub melden."
+"© SANSEVIERIA OÜ. Lizenz SANSEVIERIA 1.1."
+el
+"Έκδοση {{kalliope.version}} ({{kalliope.date}}). Η Kalliope είναι δωρεάν και έχει δημόσια διαθέσιμο κώδικα. Μπορείς να τη χρησιμοποιείς, να τη μελετάς, να την τροποποιείς και να τη μοιράζεσαι, αλλά δεν επιτρέπεται να την πουλάς. Μοντέλο fair-code, άδεια SANSEVIERIA 1.1. Δημιουργός: SANSEVIERIA OÜ. Ο ιστότοπος δεν χρησιμοποιεί cookies ούτε συλλέγει στατιστικά στοιχεία."
+"Η SANSEVIERIA OÜ. Τα ονόματα των δημιουργών βρίσκονται στο αρχείο NOTICE του πηγαίου κώδικα. Δεν υπάρχει τηλεφωνική υποστήριξη, διεύθυνση email ή πιστοποίηση. Μπορείς να στείλεις αναφορά μέσω GitHub."
+"© SANSEVIERIA OÜ. Άδεια SANSEVIERIA 1.1."
+en
+"Version {{kalliope.version}}, released {{kalliope.date}}. Kalliope is a free program whose code is public. You can use, study, change and share it, but you can’t sell it. It follows the fair-code model under the SANSEVIERIA 1.1 license. Made by SANSEVIERIA OÜ. This site uses no cookies or analytics."
+"SANSEVIERIA OÜ. You can find the authors in the NOTICE file in the source code. There’s no phone or email support, and Kalliope has no certification. You can report problems on GitHub."
+"© SANSEVIERIA OÜ. SANSEVIERIA 1.1 license."
+es
+"Versión {{kalliope.version}} del {{kalliope.date}}. Kalliope es un programa gratuito cuyo código es público. Puedes usarlo, estudiarlo, modificarlo y compartirlo, pero no venderlo. Modelo fair-code, licencia SANSEVIERIA 1.1. Desarrollado por SANSEVIERIA OÜ. Este sitio no usa cookies ni recopila estadísticas."
+"SANSEVIERIA OÜ. Los nombres de los autores figuran en el archivo NOTICE del código. No hay atención telefónica, dirección de correo electrónico ni certificación. Puedes comunicar las incidencias en GitHub."
+"© SANSEVIERIA OÜ. Licencia SANSEVIERIA 1.1."
+et
+"Versioon {{kalliope.version}} ({{kalliope.date}}). Kalliope on tasuta programm, mille kood on avalik. Võid seda kasutada, uurida, muuta ja jagada, kuid müüa ei tohi. Mudel on fair-code ja litsents on SANSEVIERIA 1.1. Kalliope looja on SANSEVIERIA OÜ. See veebileht ei kasuta küpsiseid ega kogu külastusstatistikat."
+"SANSEVIERIA OÜ. Autorid on kirjas lähtekoodi failis NOTICE. Telefonituge ega meiliaadressi pole. Kalliopel pole sertifikaati. Probleemidest saab teada anda GitHubis."
+"© SANSEVIERIA OÜ. Litsents SANSEVIERIA 1.1."
+fi
+"Versio {{kalliope.version}}, julkaistu {{kalliope.date}}. Ohjelma on maksuton, ja sen koodi on julkinen. Saat käyttää, tutkia, muokata ja jakaa ohjelmaa, mutta et saa myydä sitä. Malli on fair-code ja lisenssi on SANSEVIERIA 1.1. Ohjelman on tehnyt SANSEVIERIA OÜ. Sivusto ei käytä evästeitä eikä kerää kävijätilastoja."
+"Kalliopen takana on SANSEVIERIA OÜ. Tekijät on lueteltu lähdekoodin NOTICE-tiedostossa. Puhelintukea, sähköpostiosoitetta tai sertifiointia ei ole. Palautetta voi lähettää GitHubissa."
+"© SANSEVIERIA OÜ. Lisenssi: SANSEVIERIA 1.1."
+fr
+"Version {{kalliope.version}} du {{kalliope.date}}. Kalliope est un programme gratuit dont le code est public. Vous pouvez l’utiliser, l’étudier, le modifier et le partager, mais pas le vendre. Modèle fair-code, licence SANSEVIERIA 1.1. Un logiciel de SANSEVIERIA OÜ. Ce site n’utilise ni cookies ni outils de mesure d’audience."
+"SANSEVIERIA OÜ. Les noms des auteurs figurent dans le fichier NOTICE du code source. Il n’y a ni assistance téléphonique, ni adresse e-mail, ni certification. Les signalements se font sur GitHub."
+"© SANSEVIERIA OÜ. Licence SANSEVIERIA 1.1."
+ga
+"Leagan {{kalliope.version}}, {{kalliope.date}}. Tá Kalliope saor in aisce agus tá a chód ar fáil don phobal. Is féidir leat é a úsáid, staidéar a dhéanamh air, é a athrú agus é a roinnt. Ní cheadaítear é a dhíol. An tsamhail fair-code, ceadúnas SANSEVIERIA 1.1. Is é SANSEVIERIA OÜ a dhéanann Kalliope. Ní úsáideann an suíomh seo fianáin ná staitisticí."
+"SANSEVIERIA OÜ. Tá ainmneacha na n-údar sa chomhad NOTICE a ghabhann leis an gcód. Níl tacaíocht ar an bhfón, seoladh ríomhphoist ná deimhniú ann. Seoltar tuairiscí trí GitHub."
+"© SANSEVIERIA OÜ. Ceadúnas SANSEVIERIA 1.1."
+hi
+"वर्शन {{kalliope.version}}, {{kalliope.date}}। Kalliope मुफ़्त है और इसका कोड सार्वजनिक है। आप इसका इस्तेमाल और अध्ययन कर सकते हैं, इसे बदल और बाँट सकते हैं, लेकिन बेच नहीं सकते। मॉडल fair-code है और लाइसेंस SANSEVIERIA 1.1 है। इसे SANSEVIERIA OÜ ने बनाया है। यह साइट कुकी का इस्तेमाल नहीं करती और न ही आने वालों के आँकड़े जुटाती है।"
+"SANSEVIERIA OÜ ने। इसे बनाने वालों के नाम सोर्स कोड की NOTICE फ़ाइल में हैं। फ़ोन पर मदद की सुविधा, ईमेल पता या कोई प्रमाणन नहीं है। आप GitHub पर हमें अपनी बात बता सकते हैं।"
+"© SANSEVIERIA OÜ. लाइसेंस SANSEVIERIA 1.1।"
+hr
+"Verzija {{kalliope.version}} ({{kalliope.date}}). Besplatan program čiji je izvorni kod javan. Možeš ga koristiti, proučavati, mijenjati i dijeliti, ali ga ne smiješ prodavati. Model fair-code, licenca SANSEVIERIA 1.1. Program je izradila tvrtka SANSEVIERIA OÜ. Ove stranice ne koriste kolačiće i ne prikupljaju statistiku posjeta."
+"SANSEVIERIA OÜ. Autori su navedeni u datoteci NOTICE uz izvorni kod. Nema telefonske podrške, adrese e-pošte ni certifikata. Probleme možeš prijaviti na GitHubu."
+"© SANSEVIERIA OÜ. Licenca SANSEVIERIA 1.1."
+
+exec
+/bin/bash -lc "rg -A2 'msgctxt \"st.d.chi.q\"' website/lingue/{hi,ar,ga,cs,en}.po" in /workspace/kalliope
+ succeeded in 0ms:
+website/lingue/en.po:msgctxt "st.d.chi.q"
+website/lingue/en.po-msgid "Chi c'è dietro?"
+website/lingue/en.po-msgstr "Who makes it?"
+--
+website/lingue/cs.po:msgctxt "st.d.chi.q"
+website/lingue/cs.po-msgid "Chi c'è dietro?"
+website/lingue/cs.po-msgstr "Kdo za programem stojí?"
+--
+website/lingue/ar.po:msgctxt "st.d.chi.q"
+website/lingue/ar.po-msgid "Chi c'è dietro?"
+website/lingue/ar.po-msgstr "من يقف وراء البرنامج؟"
+--
+website/lingue/ga.po:msgctxt "st.d.chi.q"
+website/lingue/ga.po-msgid "Chi c'è dietro?"
+website/lingue/ga.po-msgstr "Cé atá taobh thiar de?"
+--
+website/lingue/hi.po:msgctxt "st.d.chi.q"
+website/lingue/hi.po-msgid "Chi c'è dietro?"
+website/lingue/hi.po-msgstr "इसे किसने बनाया है?"
+
+exec
+/bin/bash -lc "python3 - <<'PY'
+from pathlib import Path
+import re
+name = 'Davide Briani'
+company = 'SANSEVIERIA OÜ'
+status = {
+'ar': ('تنتجه SANSEVIERIA OÜ. تجد أسماء المؤلفين', 'ينتجه Davide Briani، وهو يملك حقوقه. تجد أسماء المؤلفين الآخرين'),
+'bg': ('SANSEVIERIA OÜ. Имената на авторите', 'Davide Briani, който държи правата върху програмата. Имената на останалите автори'),
+'bn': ('SANSEVIERIA OÜ। নির্মাতাদের', 'Davide Briani, যাঁর কাছে প্রোগ্রামটির স্বত্ব রয়েছে। অন্য নির্মাতাদের'),
+'cs': ('SANSEVIERIA OÜ. Jména autorů', 'Davide Briani, kterému patří práva k programu. Jména ostatních autorů'),
+'da': ('SANSEVIERIA OÜ. Navnene på dem', 'Davide Briani, som har rettighederne til programmet. Navnene på de andre'),
+'de': ('SANSEVIERIA OÜ. Wer an', 'Davide Briani hat die Rechte an Kalliope. Wer sonst an'),
+'el': ('Η SANSEVIERIA OÜ. Τα ονόματα των δημιουργών', 'Ο Davide Briani, που έχει τα δικαιώματα του προγράμματος. Τα ονόματα των άλλων δημιουργών'),
+'en': ('SANSEVIERIA OÜ. You can find the authors', 'Davide Briani, who holds the rights to Kalliope. You can find the other authors'),
+'es': ('SANSEVIERIA OÜ. Los nombres de los autores', 'Davide Briani, que tiene los derechos del programa. Los nombres de los demás autores'),
+'et': ('SANSEVIERIA OÜ. Autorid', 'Davide Briani, kellele kuuluvad programmi autoriõigused. Teised autorid'),
+'fi': ('SANSEVIERIA OÜ. Tekijät', 'Davide Briani, joka omistaa ohjelman oikeudet. Muut tekijät'),
+'fr': ('SANSEVIERIA OÜ. Les noms des auteurs', 'Davide Briani, qui en détient les droits. Les noms des autres auteurs'),
+'ga': ('SANSEVIERIA OÜ. Tá ainmneacha na n-údar', 'Is le Davide Briani na cearta ar an gclár. Tá ainmneacha na n-údar eile'),
+'hi': ('SANSEVIERIA OÜ ने। इसे बनाने वालों', 'Davide Briani ने। इस प्रोग्राम के अधिकार उनके पास हैं। इसे बनाने वाले बाकी लोगों'),
+'hr': ('SANSEVIERIA OÜ. Autori', 'Davide Briani, koji ima prava na program. Ostali autori'),
+}
+footers = {'hr': ('izradila tvrtka '+company, 'izradio '+name), 'bn': ('তৈরি করেছে '+company, 'তৈরি করেছেন '+name)}
+keys = ('piede.testo','st.d.chi.a','programma.modali.sansevieria-ou-licenza-sansevieria')
+for lang, status_edit in status.items():
+ path = Path('website/lingue') / (lang+'.po')
+ raw = path.read_bytes().decode()
+ blocks = raw.split('\\n\\n')
+ updated = blocks.copy()
+ for key,(old,new) in zip(keys,(footers.get(lang,(company,name)),status_edit,(company,name))):
+  i, = [i for i,b in enumerate(blocks) if f'msgctxt \"{key}\"\\n' in b]
+  prefix, value = blocks[i].split('\\nmsgstr ')
+  assert value.count(old)==1 and prefix.count(', fuzzy\\n')==1 and prefix.count('\\n#|')==1
+  prefix = re.sub(r'"'^#'"\\|["'^'"\\n]*\\n', '', prefix.replace(', fuzzy\\n','\\n'),flags=re.M)
+  updated[i] = prefix+'\\nmsgstr '+value.replace(old,new)
+ assert sum(a"'!=b for a,b in zip(blocks,updated))==3
+ path.write_bytes('"'\\n\\n'.join(updated).encode())
+PY" in /workspace/kalliope
+ succeeded in 12ms:
+exec
+/bin/bash -lc 'python3 -I tools/translations.py check en --complete' in /workspace/kalliope
+exec
+/bin/bash -lc 'python3 -I tools/translations.py check el --complete' in /workspace/kalliope
+exec
+/bin/bash -lc 'python3 -I tools/translations.py check ar --complete' in /workspace/kalliope
+exec
+/bin/bash -lc 'python3 -I tools/translations.py check de --complete' in /workspace/kalliope
+exec
+/bin/bash -lc 'python3 -I tools/translations.py check hr --complete' in /workspace/kalliope
+exec
+/bin/bash -lc 'python3 -I tools/translations.py check da --complete' in /workspace/kalliope
+exec
+/bin/bash -lc 'python3 -I tools/translations.py check bn --complete' in /workspace/kalliope
+exec
+/bin/bash -lc 'python3 -I tools/translations.py check et --complete' in /workspace/kalliope
+exec
+/bin/bash -lc 'python3 -I tools/translations.py check es --complete' in /workspace/kalliope
+exec
+/bin/bash -lc 'python3 -I tools/translations.py check ga --complete' in /workspace/kalliope
+exec
+/bin/bash -lc 'python3 -I tools/translations.py check cs --complete' in /workspace/kalliope
+exec
+/bin/bash -lc 'python3 -I tools/translations.py check fr --complete' in /workspace/kalliope
+exec
+/bin/bash -lc 'python3 -I tools/translations.py check bg --complete' in /workspace/kalliope
+exec
+/bin/bash -lc 'python3 -I tools/translations.py check hi --complete' in /workspace/kalliope
+exec
+/bin/bash -lc 'python3 -I tools/translations.py check fi --complete' in /workspace/kalliope
+ succeeded in 1358ms:
+bg: 807/807 entries ready
+
+ succeeded in 1442ms:
+en: 807/807 entries ready
+
+ succeeded in 1709ms:
+el: 807/807 entries ready
+
+ succeeded in 1963ms:
+de: 807/807 entries ready
+
+ succeeded in 2153ms:
+da: 807/807 entries ready
+
+ succeeded in 2215ms:
+fi: 807/807 entries ready
+
+ succeeded in 2342ms:
+hi: 807/807 entries ready
+
+ succeeded in 2400ms:
+hr: 807/807 entries ready
+
+ succeeded in 2368ms:
+cs: 807/807 entries ready
+
+ succeeded in 2425ms:
+et: 807/807 entries ready
+
+ succeeded in 2452ms:
+ar: 807/807 entries ready
+
+ succeeded in 2465ms:
+ga: 807/807 entries ready
+
+ succeeded in 2486ms:
+fr: 807/807 entries ready
+
+ succeeded in 2546ms:
+es: 807/807 entries ready
+
+ succeeded in 2554ms:
+bn: 807/807 entries ready
+
+codex
+Aggiornate le tre voci in ciascuna delle 15 lingue. Tutti i cataloghi hanno superato il controllo `--complete`, con 807 voci su 807 pronte.
+
+```text
+ar  . من إنتاج Davide Briani. لا يستخدم هذا الموقع ملفات تعريف الارتباط ولا يجمع إحصاءات.
+bg  . Разработена от Davide Briani. Този сайт не използва бисквитки и не събира статистика.
+bn  । তৈরি করেছেন Davide Briani। এই সাইট কুকি ব্যবহার করে না, ভিজিটের পরিসংখ্যানও রাখে না।
+cs  . Kalliope vytváří Davide Briani. Tento web nepoužívá cookies ani nesbírá statistiky.
+da  -licensen. Udviklet af Davide Briani. Dette websted bruger hverken cookies eller besøgsstatistik.
+de  . Von Davide Briani. Diese Website verwendet keine Cookies und erhebt keine Nutzungsstatistiken.
+el  . Δημιουργός: Davide Briani. Ο ιστότοπος δεν χρησιμοποιεί cookies ούτε συλλέγει στατιστικά στοιχεία.
+en  license. Made by Davide Briani. This site uses no cookies or analytics.
+es  . Desarrollado por Davide Briani. Este sitio no usa cookies ni recopila estadísticas.
+et  . Kalliope looja on Davide Briani. See veebileht ei kasuta küpsiseid ega kogu külastusstatistikat.
+fi  . Ohjelman on tehnyt Davide Briani. Sivusto ei käytä evästeitä eikä kerää kävijätilastoja.
+fr  . Un logiciel de Davide Briani. Ce site n’utilise ni cookies ni outils de mesure d’audience.
+ga  . Is é Davide Briani a dhéanann Kalliope. Ní úsáideann an suíomh seo fianáin ná staitisticí.
+hi  है। इसे Davide Briani ने बनाया है। यह साइट कुकी का इस्तेमाल नहीं करती और न ही आने वालों के आँकड़े जुटाती है।
+hr  . Program je izradio Davide Briani. Ove stranice ne koriste kolačiće i ne prikupljaju statistiku posjeta.
+```
+hook: Stop
+hook: Stop Completed
+tokens used
+21.282
+Aggiornate le tre voci in ciascuna delle 15 lingue. Tutti i cataloghi hanno superato il controllo `--complete`, con 807 voci su 807 pronte.
+
+```text
+ar  . من إنتاج Davide Briani. لا يستخدم هذا الموقع ملفات تعريف الارتباط ولا يجمع إحصاءات.
+bg  . Разработена от Davide Briani. Този сайт не използва бисквитки и не събира статистика.
+bn  । তৈরি করেছেন Davide Briani। এই সাইট কুকি ব্যবহার করে না, ভিজিটের পরিসংখ্যানও রাখে না।
+cs  . Kalliope vytváří Davide Briani. Tento web nepoužívá cookies ani nesbírá statistiky.
+da  -licensen. Udviklet af Davide Briani. Dette websted bruger hverken cookies eller besøgsstatistik.
+de  . Von Davide Briani. Diese Website verwendet keine Cookies und erhebt keine Nutzungsstatistiken.
+el  . Δημιουργός: Davide Briani. Ο ιστότοπος δεν χρησιμοποιεί cookies ούτε συλλέγει στατιστικά στοιχεία.
+en  license. Made by Davide Briani. This site uses no cookies or analytics.
+es  . Desarrollado por Davide Briani. Este sitio no usa cookies ni recopila estadísticas.
+et  . Kalliope looja on Davide Briani. See veebileht ei kasuta küpsiseid ega kogu külastusstatistikat.
+fi  . Ohjelman on tehnyt Davide Briani. Sivusto ei käytä evästeitä eikä kerää kävijätilastoja.
+fr  . Un logiciel de Davide Briani. Ce site n’utilise ni cookies ni outils de mesure d’audience.
+ga  . Is é Davide Briani a dhéanann Kalliope. Ní úsáideann an suíomh seo fianáin ná staitisticí.
+hi  है। इसे Davide Briani ने बनाया है। यह साइट कुकी का इस्तेमाल नहीं करती और न ही आने वालों के आँकड़े जुटाती है।
+hr  . Program je izradio Davide Briani. Ove stranice ne koriste kolačiće i ne prikupljaju statistiku posjeta.
+```

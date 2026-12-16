@@ -46,3 +46,7 @@
 13:52:46 end int2-g6 rc=0 1 min
 13:53:14 end int2-g4 rc=0 2 min
 13:53:18 end int2-g5 rc=0 2 min
+20:35:29 start titolare-a (ar bg bn cs da de el en es et fi fr ga hi hr)
+20:35:29 start titolare-b (hu id lt lv mt nl pl pt ro sk sl sv ur zh)
+20:36:36 end titolare-b rc=0 1 min
+20:36:37 end titolare-a rc=0 1 min

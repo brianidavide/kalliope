@@ -110,8 +110,8 @@ msgstr "语言"
 #: 404.html index.html installa/index.html non-ancora/index.html perche/index.html riunione/index.html stato/index.html
 #, kalliope-markup, python-brace-format
 msgctxt "piede.testo"
-msgid "Versione {{kalliope.version}} del {{kalliope.date}}. Gratis, con il codice pubblico: puoi usarlo, studiarlo, modificarlo e condividerlo, ma non rivenderlo. Modello fair-code, licenza SANSEVIERIA 1.1. Prodotto da SANSEVIERIA OÜ. Questo sito non usa cookie né statistiche."
-msgstr "版本 {{kalliope.version}}，发布于 {{kalliope.date}}。Kalliope 免费，代码公开。你可以使用、研究、修改和分享它，但不能出售它。采用 fair-code 模式和 SANSEVIERIA 1.1 许可证。由 SANSEVIERIA OÜ 制作。本网站不使用 Cookie，也不统计访问情况。"
+msgid "Versione {{kalliope.version}} del {{kalliope.date}}. Gratis, con il codice pubblico: puoi usarlo, studiarlo, modificarlo e condividerlo, ma non rivenderlo. Modello fair-code, licenza SANSEVIERIA 1.1. Prodotto da Davide Briani. Questo sito non usa cookie né statistiche."
+msgstr "版本 {{kalliope.version}}，发布于 {{kalliope.date}}。Kalliope 免费，代码公开。你可以使用、研究、修改和分享它，但不能出售它。采用 fair-code 模式和 SANSEVIERIA 1.1 许可证。由 Davide Briani 制作。本网站不使用 Cookie，也不统计访问情况。"
 
 #: index.html
 #, kalliope-markup
@@ -3695,8 +3695,8 @@ msgstr "是谁做的？"
 #: stato/index.html
 #, kalliope-markup
 msgctxt "st.d.chi.a"
-msgid "SANSEVIERIA OÜ; gli autori sono nel file NOTICE del codice. Non c'è un'assistenza telefonica, né un indirizzo e‑mail, né una certificazione: le segnalazioni passano da GitHub."
-msgstr "由 SANSEVIERIA OÜ 制作。作者名单在源代码的 NOTICE 文件里。项目没有电话客服、联系邮箱或认证。有问题可以到 GitHub 反馈。"
+msgid "Davide Briani, che ne ha i diritti; gli altri autori sono nel file NOTICE del codice. Non c'è un'assistenza telefonica, né un indirizzo e‑mail, né una certificazione: le segnalazioni passano da GitHub."
+msgstr "由 Davide Briani 制作，他拥有这个程序的版权。其他作者的名单在源代码的 NOTICE 文件里。项目没有电话客服、联系邮箱或认证。有问题可以到 GitHub 反馈。"
 
 #. Tags in the text (move the words, keep every tag, each inside the same tag):
 #.   <1> = <span class="freccia" aria-hidden="true">
@@ -4499,8 +4499,8 @@ msgstr "读取语音消息（.opus）。"
 #: crates/app/ui/kalliope/modali.slint
 #, kalliope-slint
 msgctxt "programma.modali.sansevieria-ou-licenza-sansevieria"
-msgid "© SANSEVIERIA OÜ. Licenza SANSEVIERIA 1.1."
-msgstr "© SANSEVIERIA OÜ。采用 SANSEVIERIA 1.1 许可证。"
+msgid "© Davide Briani. Licenza SANSEVIERIA 1.1."
+msgstr "© Davide Briani。采用 SANSEVIERIA 1.1 许可证。"
 
 #. The button that closes the About window.
 #: crates/app/ui/kalliope/modali.slint
