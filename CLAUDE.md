@@ -98,7 +98,7 @@ per i caratteri stanno in `materiali-locali/playwright/`. I campioni vocali, i m
   `SANSEVIERIA-OU/sansevieria-ou.github.io` contiene una pagina di rimando per ogni pagina del sito, che conserva l'ancora, e una 404
   che rimanda qualunque altro percorso. Se il sito aggiunge pagine, quei rimandi si rigenerano. Nell'organizzazione non si crea mai un
   repository chiamato `kalliope`, perché spegnerebbe i rimandi di GitHub. L'identificativo del programma resta
-  `io.github.sansevieria_ou.kalliope`, così le icone già fissate continuano a funzionare. I diritti sono di Davide Briani (proprietario, 16/12/2026: «la licenza è sansevieria fair license da assegnare comunque a me»): «©» e «Prodotto da» dicono lui; SANSEVIERIA OÜ resta lo Steward, perché il testo della licenza lo nomina. Uscito
+  `io.github.sansevieria_ou.kalliope`, così le icone già fissate continuano a funzionare. I diritti sono di Davide Briani (proprietario, 16/12/2026: «la licenza è sansevieria fair license da assegnare comunque a me»): «©» e «Prodotto da» dicono lui; SANSEVIERIA OÜ resta lo Steward finché la licenza non cambia: il proprietario vuole essere lui lo Steward, con la SANSEVIERIA Fair License 1.0 quando sarà pubblicata (issue #45, da non cominciare prima). Uscito
   con la **1.2**.
 - **Il telefono** (17/11/2026): «non è per telefono: è solo desktop per il momento». Il sito non dice «non ancora» per
   il telefono.
