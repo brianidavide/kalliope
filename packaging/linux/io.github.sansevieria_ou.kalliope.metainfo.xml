@@ -37,6 +37,11 @@
   </supports>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="1.3" date="2026-12-16">
+      <description>
+        <p>The About window now names the rights holder, Davide Briani. The licence is the same, SANSEVIERIA 1.1.</p>
+      </description>
+    </release>
     <release version="1.2" date="2026-12-16">
       <description>
         <p>Kalliope has a new address: the website is now brianidavide.github.io/kalliope, and the code and the downloads are at github.com/brianidavide/kalliope. The help links in the program open the new website, and the old addresses still lead to the new ones.</p>
