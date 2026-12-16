@@ -61,6 +61,14 @@ class Catches(unittest.TestCase):
                 self.assertEqual(process.returncode, 1, line)
                 self.assertIn(kind, process.stdout)
 
+    def test_slints_badge_that_forgets_the_mirror(self):
+        # AboutSlint is a logo and words: in the mirrored window it read backwards («tnils») until it turned itself back
+        defects, process = self.broken("component A { AboutSlint { preferred-height: 10 * Token.a; } }")
+        self.assertEqual([d[2] for d in defects], ["SPECCHIO"])
+        self.assertEqual(process.returncode, 1)
+        defects, _ = self.broken("component A { AboutSlint { transform-scale-x: Token.verso; } }")
+        self.assertEqual(defects, [])
+
     def test_a_hand_written_value_in_another_file_of_the_folder(self):
         defects, process = self.broken("component B { Rectangle { height: 40px; } }", "altro.slint")
         self.assertEqual(len(defects), 1)

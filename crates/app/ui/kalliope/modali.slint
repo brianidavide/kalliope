@@ -139,7 +139,8 @@ export component Informazioni inherits Modale {
                     text: @tr("programma.modali.sansevieria-ou-licenza-sansevieria" => "© Davide Briani. Licenza SANSEVIERIA 1.1.");
                     wrap: word-wrap; color: Token.testo-tenue; font-size: Token.corpo-nota * Aspetto.scala;
                 }
-                AboutSlint { preferred-height: self.min-height; }
+                // Slint's badge is a logo and words: like an Image, it turns itself back in the mirrored window
+                AboutSlint { transform-scale-x: Token.verso; preferred-height: self.min-height; }
             }
         }
         HorizontalLayout {

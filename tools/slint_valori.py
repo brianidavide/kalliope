@@ -34,7 +34,7 @@ CONTROLLI = [
     ("CARATTERE", re.compile(r"\bfont-family\s*:\s*\"|\bfont-weight\s*:\s*\d")),
     # SPECCHIO is not a pattern: see specchio()
 ]
-ELEMENTI_CHE_SI_LEGGONO = ("Text", "TextInput", "Image")
+ELEMENTI_CHE_SI_LEGGONO = ("Text", "TextInput", "Image", "AboutSlint")   # AboutSlint: Slint's badge, a logo and words, read like an Image
 MARCA = re.compile(r"//\s*fisso:\s*\S")
 
 
