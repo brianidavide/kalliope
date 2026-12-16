@@ -30,7 +30,7 @@ Nessun commit, nessun push, nessuna finestra sullo schermo, nessun altro agente.
    **I moltiplicatori** di `scendono()` (6), la curva delle dissolvenze delle domande, le fasce del passo che conta (4) e l'aria di ciò che un gesto apre: 13 token nuovi in fondo a `token.css`
    («Costruzione di «stato»», `TOKEN.md`); nessun numero resta nello script.
 3. **Le fonti si aprono (M7)** — ogni nome di file di `.fonte` (14 etichette, più i due file di «L'elenco completo» delle licenze) è `<a href="{{kalliope.source.url}}/percorso">` (cartelle: `{{kalliope.tree.url}}`), da
-   `https://github.com/SANSEVIERIA-OU/kalliope/blob|tree/<tag della versione mostrata>`; `title` con il percorso intero; stile `.fonte a` in `catena.css`. **Prova nella costruzione** (`passo_fonti`, `percorsi_della_versione`):
+   `https://github.com/brianidavide/kalliope/blob|tree/<tag della versione mostrata>`; `title` con il percorso intero; stile `.fonte a` in `catena.css`. **Prova nella costruzione** (`passo_fonti`, `percorsi_della_versione`):
    la costruzione chiede al repository i file di quella versione (git locale se ha il tag, altrimenti l'API pubblica; offline senza tag: non può sapere e lo dice) e una fonte che a quella versione non c'è resta il suo nome,
    senza collegamento, con una riga nel registro. **Risultato a `v0.1-rc.1`**: 23 collegamenti su 24 si aprono su un file o una cartella che c'è; **`.github/workflows/pages.yml` a quella versione non esiste** (il sito è stato
    aggiunto dopo): resta etichetta senza collegamento. *Da confermare con chi coordina* (nessun file di quella versione dice che il sito sta su GitHub Pages; alla prossima release il collegamento tornerebbe da solo).

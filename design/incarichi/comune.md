@@ -2,7 +2,7 @@
 
 - Skill del metodo: `/home/dev/.claude/plugins/cache/vibe-next/vibe-next/0.45.0/skills/design-system-generator`
   (chiamata `<skill>` sotto). Leggi `SKILL.md` e i riferimenti che il tuo incarico indica.
-- Progetto: `/workspace/kalliope` (repository pubblico SANSEVIERIA-OU/kalliope). Lavoro di design in
+- Progetto: `/workspace/kalliope` (repository pubblico brianidavide/kalliope). Lavoro di design in
   `/workspace/kalliope/design/`, sito pubblicato in `/workspace/kalliope/site/`.
 - Lingua: documenti di lavoro e testi del sito in italiano.
 - **Schermo: `DISPLAY=:0` e `WAYLAND_DISPLAY=wayland-1` sono il desktop VERO dell'utente, montato in questo

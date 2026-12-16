@@ -11,7 +11,7 @@ RIF = {
  'elevenlabs-ivc': ('ElevenLabs Instant Voice Clone', 'https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/instant-voice-cloning', 'flusso di creazione della voce', 2026, 'non applicabile'),
  'acapela-mov': ('Acapela My Own Voice', 'https://mov.acapela-group.com/faq/faq-computer/', 'flusso di creazione della voce', 2026, 'non applicabile'),
  'speechify': ('Speechify (Mac)', 'https://speechify.com/mac/', 'lettura e dettatura (app)', 2026, 'Apple Design Award 2025, Inclusivity, Winner'),
- 'sito-kalliope': ('Sito di Kalliope', 'https://sansevieria-ou.github.io/kalliope/it/', 'termine di paragone: identità', 2026, 'non applicabile'),
+ 'sito-kalliope': ('Sito di Kalliope', 'https://brianidavide.github.io/kalliope/it/', 'termine di paragone: identità', 2026, 'non applicabile'),
  'kalipso': ('Finestra di Kalipso', '/workspace/kalipso/artifacts/design-rebuild/', 'termine di paragone: metro di qualità', 2026, 'non applicabile'),
 }
 SCRITTURA = ['proloquo4text','predictable','apple-live-speech','vocable','cboard','grid3','speechify','sito-kalliope','kalipso']

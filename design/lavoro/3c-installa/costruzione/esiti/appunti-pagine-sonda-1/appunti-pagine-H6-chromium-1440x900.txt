@@ -10,7 +10,7 @@ ok   ar/stato/: gli appunti dopo «pillola.azione «⁦Copia il messaggio⁩»»
 ok   ar/stato/: console pulita
 NO   ar/installa/: selezione a mano di 110 elementi tecnici (62 nascosti) senza segni invisibili · 29 con segni, il primo: pre: <U+2066>sha256sum kalliope-0.1-rc.1-amd64.deb<U+2069>
 NO   ar/installa/: gli appunti dopo «copia «⁦Copia⁩⁦Copiato⁩»» senza segni invisibili · <U+2066>sha256sum kalliope-0.1-rc.1-amd64.deb<U+2069>
-NO   ar/installa/: gli appunti dopo «pillola.chiara «⁦Copia l⁩'⁦indirizzo⁩»» senza segni invisibili · <U+2066>https://sansevieria-ou.github.io/kalliope/ar/installa<U+2069>/
+NO   ar/installa/: gli appunti dopo «pillola.chiara «⁦Copia l⁩'⁦indirizzo⁩»» senza segni invisibili · <U+2066>https://brianidavide.github.io/kalliope/ar/installa<U+2069>/
 ok   ar/installa/: console pulita
 ok   ur/(home): selezione a mano di 0 elementi tecnici (0 nascosti) senza segni invisibili
 --   ur/(home): nessun pulsante «Copia» visibile
@@ -23,7 +23,7 @@ ok   ur/stato/: gli appunti dopo «pillola.azione «⁦Copia il messaggio⁩»»
 ok   ur/stato/: console pulita
 NO   ur/installa/: selezione a mano di 110 elementi tecnici (62 nascosti) senza segni invisibili · 31 con segni, il primo: pre: <U+2066>sha256sum kalliope-0.1-rc.1-amd64.deb<U+2069>
 NO   ur/installa/: gli appunti dopo «copia «⁦Copia⁩⁦Copiato⁩»» senza segni invisibili · <U+2066>sha256sum kalliope-0.1-rc.1-amd64.deb<U+2069>
-NO   ur/installa/: gli appunti dopo «pillola.chiara «⁦Copia l⁩'⁦indirizzo⁩»» senza segni invisibili · <U+2066>https://sansevieria-ou.github.io/kalliope/ur/installa<U+2069>/
+NO   ur/installa/: gli appunti dopo «pillola.chiara «⁦Copia l⁩'⁦indirizzo⁩»» senza segni invisibili · <U+2066>https://brianidavide.github.io/kalliope/ur/installa<U+2069>/
 ok   ur/installa/: console pulita
 ok   ar-XB/(home): selezione a mano di 0 elementi tecnici (0 nascosti) senza segni invisibili
 --   ar-XB/(home): nessun pulsante «Copia» visibile
@@ -36,7 +36,7 @@ NO   ar-XB/stato/: gli appunti dopo «pillola.azione «‮Copia il messaggio‬�
 ok   ar-XB/stato/: console pulita
 ok   ar-XB/installa/: selezione a mano di 110 elementi tecnici (62 nascosti) senza segni invisibili
 ok   ar-XB/installa/: gli appunti dopo «copia «‮Copia‬‮Copiato‬»» senza segni invisibili · sha256sum kalliope-0.1-rc.1-amd64.deb
-ok   ar-XB/installa/: gli appunti dopo «pillola.chiara «‮Copia l'indirizzo‬»» senza segni invisibili · https://sansevieria-ou.github.io/kalliope/ar-XB/installa/
+ok   ar-XB/installa/: gli appunti dopo «pillola.chiara «‮Copia l'indirizzo‬»» senza segni invisibili · https://brianidavide.github.io/kalliope/ar-XB/installa/
 ok   ar-XB/installa/: console pulita
 ok   it/(home): selezione a mano di 1 elementi tecnici (0 nascosti) senza segni invisibili
 --   it/(home): nessun pulsante «Copia» visibile
@@ -49,7 +49,7 @@ ok   it/stato/: gli appunti dopo «pillola.azione «Copia il messaggio»» senza
 ok   it/stato/: console pulita
 ok   it/installa/: selezione a mano di 111 elementi tecnici (62 nascosti) senza segni invisibili
 ok   it/installa/: gli appunti dopo «copia «CopiaCopiato»» senza segni invisibili · sha256sum kalliope-0.1-rc.1-amd64.deb
-ok   it/installa/: gli appunti dopo «pillola.chiara «Copia l'indirizzo»» senza segni invisibili · https://sansevieria-ou.github.io/kalliope/it/installa/
+ok   it/installa/: gli appunti dopo «pillola.chiara «Copia l'indirizzo»» senza segni invisibili · https://brianidavide.github.io/kalliope/it/installa/
 ok   it/installa/: console pulita
 39 ok, 9 NO
 # uscita: 1

@@ -27,7 +27,7 @@
 2. **Dati, non scritti a mano**: l'indirizzo mostrato nella bolla del messaggio e quello copiato sono lo stesso e vengono
    dai dati del sito (M5), come il `canonical`; i moltiplicatori della discesa dei file in `stato.js` vanno nei token.
 3. **Le fonti si aprono (M7, deciso da chi coordina)**: ogni fonte citata accanto a una cifra o a un fatto è un
-   collegamento al file nel repository pubblico (`https://github.com/SANSEVIERIA-OU/kalliope`) **alla versione mostrata
+   collegamento al file nel repository pubblico (`https://github.com/brianidavide/kalliope`) **alla versione mostrata
    dalla pagina**, preso dai dati della versione di `tools/site.py`, mai scritto a mano; verifica che ogni collegamento
    porti a un file che esiste a quella versione (una prova nella costruzione o in `test_translations.py`, come per i
    collegamenti interni).

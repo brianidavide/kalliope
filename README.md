@@ -7,13 +7,13 @@ any conferencing app (Zoom, Teams, Meet, Webex, Jitsi…) can select. Everything
 Goals: excellent, punctuation-aware voice quality on modest CPUs; a very small app with the best
 performance per watt; Italian first.
 
-**Status:** for Linux x86_64; the latest version is on the [releases page](https://github.com/SANSEVIERIA-OU/kalliope/releases/latest). The app speaks into a virtual microphone named
+**Status:** for Linux x86_64; the latest version is on the [releases page](https://github.com/brianidavide/kalliope/releases/latest). The app speaks into a virtual microphone named
 "Kalliope". It has been tested end to end with PipeWire 1.6 but not yet with Zoom, Teams or Meet on
 a real desktop. Windows and macOS builds compile and pass tests, but have no virtual microphone yet.
 
 ## Use it (Linux)
 
-1. Install the package for your system from the [releases page](https://github.com/SANSEVIERIA-OU/kalliope/releases)
+1. Install the package for your system from the [releases page](https://github.com/brianidavide/kalliope/releases)
    and open **Kalliope**.
 2. The voices come inside the package: Kalliope downloads nothing and works offline from the
    first start.
@@ -116,10 +116,10 @@ the parts that keep their own licences. It is not open source as the OSI defines
 
 ## Releases
 
-Website: https://sansevieria-ou.github.io/kalliope/
+Website: https://brianidavide.github.io/kalliope/
 
-The first version is [0.1](https://github.com/SANSEVIERIA-OU/kalliope/releases/tag/v0.1). Each
-version is published on the [releases page](https://github.com/SANSEVIERIA-OU/kalliope/releases), and
+The first version is [0.1](https://github.com/brianidavide/kalliope/releases/tag/v0.1). Each
+version is published on the [releases page](https://github.com/brianidavide/kalliope/releases), and
 every version is final. For now it is Linux x86_64: a `.deb` for Debian 13 and Ubuntu 24.04 or newer,
 an `.rpm` for Fedora, a `.tar.gz` for any other distribution, and for Arch
 [`kalliope-bin` on AUR](https://aur.archlinux.org/packages/kalliope-bin) or the PKGBUILD of the release. [CHANGELOG.md](CHANGELOG.md) says what each version brings;

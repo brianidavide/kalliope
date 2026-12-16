@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: LicenseRef-SANSEVIERIA-1.1
 """Struttura comune delle pagine: intestazione, piede, meta. Una tantum: le pagine in site/ sono poi la fonte."""
-BASE_URL = 'https://sansevieria-ou.github.io/kalliope/'
-REPO = 'https://github.com/SANSEVIERIA-OU/kalliope'
+BASE_URL = 'https://brianidavide.github.io/kalliope/'
+REPO = 'https://github.com/brianidavide/kalliope'
 
 VOCI = [('ascolta', 'Ascolta'), ('stato', 'Stato e limiti'), ('installa', 'Installa'), ('riunione', 'In riunione'), ('aiuto', 'Aiuto')]
 TAPPE = [('ascolta', 'Ascolta'), ('stato', 'Stato e limiti'), ('installa', 'Installa'), ('riunione', 'In riunione'), ('aiuto', 'Aiuto')]

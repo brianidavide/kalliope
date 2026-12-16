@@ -77,7 +77,7 @@ the whole workflow, publishing included, push a test tag `v0.0-test.N`. It skips
 is a prerelease, never the latest release, and goes neither on AUR nor on the website. Delete it
 afterwards:
 ```sh
-gh release delete v0.0-test.1 --cleanup-tag --yes -R SANSEVIERIA-OU/kalliope
+gh release delete v0.0-test.1 --cleanup-tag --yes -R brianidavide/kalliope
 ```
 
 If publishing fails after the packages were built, delete the release if it was created (with
@@ -133,7 +133,7 @@ Two releases never run at once, and a release is never cancelled half-way (`conc
 
 Build provenance attestations are free for public repositories, and Kalliope is public since
 12 November 2026: anyone can check that a file was built by this workflow with
-`gh attestation verify <file> -R SANSEVIERIA-OU/kalliope`. (v0.1-rc.1 was published while the
+`gh attestation verify <file> -R brianidavide/kalliope`. (v0.1-rc.1 was published while the
 repository was private, without attestations.) The workflow uses `actions/attest@v4` with
 `subject-path`, as GitHub's documentation does ("Generating build provenance for binaries");
 `actions/attest-build-provenance` is now only a wrapper around it.
@@ -236,7 +236,7 @@ To put a version that is already out on AUR again (after a change to the PKGBUIL
 **Actions → AUR → Run workflow**, with the version (`0.1`) and "publish" ticked; unticked, it only
 writes and tries the recipe. From a terminal:
 ```sh
-gh workflow run aur.yml -R SANSEVIERIA-OU/kalliope -f version=0.1 -f publish=true
+gh workflow run aur.yml -R brianidavide/kalliope -f version=0.1 -f publish=true
 ```
 
 ### The key
@@ -251,7 +251,7 @@ Ed25519 key used for nothing else (the owner's decision, 20 November 2026):
 To change it (a leak, or a new maintainer):
 ```sh
 ssh-keygen -t ed25519 -N '' -C 'Kalliope release, AUR' -f kalliope-aur
-gh secret set AUR_SSH_KEY -R SANSEVIERIA-OU/kalliope < kalliope-aur
+gh secret set AUR_SSH_KEY -R brianidavide/kalliope < kalliope-aur
 ```
 Put `kalliope-aur.pub` in the AUR profile and take the old public key out of it, replace the copy in
 `.env`, then delete both files. ArchWiki's guidelines also say that automatic PKGBUILD updates are
@@ -301,7 +301,7 @@ to a new Rust, about every six weeks. A branch uses `main`'s cache when it has n
 
 ## Website
 
-`website/` is published on GitHub Pages at https://sansevieria-ou.github.io/kalliope/ by
+`website/` is published on GitHub Pages at https://brianidavide.github.io/kalliope/ by
 `.github/workflows/pages.yml`, on every change to `website/`, `design-system/` or the site tools on `main`, when
 the Release workflow has published a version (it starts the Website workflow itself) and after a release is edited by hand. A push that
 brings a version to release (`tools/version.py due`) does not deploy: its pages already speak of that version, so the site waits for

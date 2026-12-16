@@ -16,7 +16,7 @@ ok   selezionando a mano file nella cartella (1) non si portano dietro segni inv
 ok   selezionando a mano cartella (1) non si portano dietro segni invisibili · {"conSegni":0,"primo":null}
 ok   selezionando a mano percorso nel pacchetto (2) non si portano dietro segni invisibili · {"conSegni":0,"primo":null}
 ok   selezionando a mano indirizzo della pagina (1) non si portano dietro segni invisibili · {"conSegni":0,"primo":null}
-ok   «Copia l'indirizzo»: gli appunti hanno l'indirizzo della pagina, senza segni invisibili · {"appunti":"https://sansevieria-ou.github.io/kalliope/ur/installa/","canonico":"https://sansevieria-ou.github.io/kalliope/ur/installa/"}
+ok   «Copia l'indirizzo»: gli appunti hanno l'indirizzo della pagina, senza segni invisibili · {"appunti":"https://brianidavide.github.io/kalliope/ur/installa/","canonico":"https://brianidavide.github.io/kalliope/ur/installa/"}
 ok   console pulita
 
 17/17 ok

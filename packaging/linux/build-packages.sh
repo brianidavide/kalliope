@@ -133,13 +133,13 @@ cat > "$deb/DEBIAN/control" <<EOF
 Package: kalliope
 Version: $package_version
 Architecture: amd64
-Maintainer: Kalliope contributors <https://github.com/SANSEVIERIA-OU/kalliope/issues>
+Maintainer: Kalliope contributors <https://github.com/brianidavide/kalliope/issues>
 Installed-Size: $(du -sk --exclude=DEBIAN "$deb" | cut -f1)
 Depends: $shlibs, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6
 Recommends: libpipewire-0.3-0t64 | libpipewire-0.3-0, libopus0, libdbus-1-3
 Section: sound
 Priority: optional
-Homepage: https://github.com/SANSEVIERIA-OU/kalliope
+Homepage: https://github.com/brianidavide/kalliope
 Description: Type, and be heard in video calls
  Kalliope is for people who cannot speak, or find speaking hard. What you type
  during a video call is spoken aloud with a natural voice, through a virtual

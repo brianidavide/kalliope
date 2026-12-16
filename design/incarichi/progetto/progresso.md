@@ -40,6 +40,6 @@ e i suoi siti di riferimento; riprovare Firefox/WebKit prima della matrice final
    «Senti anche tu»). Va detto con onestà; se sia voluto lo decide il proprietario.
 8. L'app, nel dialogo «Informazioni», non rimanda al sito né al repository; il metainfo AppStream punta al repository e
    non ha schermate: il sito sarà il primo posto con un'immagine della finestra (nota per il coordinatore).
-9. La v0.1-rc.1 NON ha l'attestazione di provenienza (`gh api repos/SANSEVIERIA-OU/kalliope/attestations/sha256:21718a38…f1b4` → 404,
+9. La v0.1-rc.1 NON ha l'attestazione di provenienza (`gh api repos/brianidavide/kalliope/attestations/sha256:21718a38…f1b4` → 404,
    12/11/2026): fu pubblicata col repository privato. Il sito non deve citare `gh attestation verify` come disponibile per questa
    versione; vale per le release future (`docs/releasing.md`).

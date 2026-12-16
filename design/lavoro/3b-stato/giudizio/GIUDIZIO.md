@@ -99,7 +99,7 @@ finché c'è la parentesi, e la parentesi va da «Scrivi la frase» a «Gli altr
 benchmarks/engines» esce dalla cornice della tappa a 320 px (`/tmp/lavoro-3bg-misure/fonte-320.png`; esame-impaginazione
 sulle 36 misure delle soglie, `/tmp/lavoro-3bg-strumenti/esame-a.log`, `esame-b.log`; il resto pulito, stati compresi).
 
-**M5. L'indirizzo mostrato non è quello copiato.** La bolla mostra «sansevieria-ou.github.io/kalliope/stato/», «Copia il
+**M5. L'indirizzo mostrato non è quello copiato.** La bolla mostra «brianidavide.github.io/kalliope/stato/», «Copia il
 messaggio» copia l'indirizzo vero della pagina (con la cartella della lingua). Il vecchio indirizzo rimanda, quindi funziona, ma
 chi confronta vede due indirizzi diversi. Prova: `/tmp/lavoro-3bg-strumenti/copia.mjs` (testo copiato nell'uscita).
 

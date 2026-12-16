@@ -1161,7 +1161,7 @@ msgstr "<1>Udało się</1>, jeśli obie sumy są identyczne, znak po znaku."
 
 #. Tags in the text (move the words, keep every tag, each inside the same tag):
 #.   <1> = <strong>
-#.   <2> = <a href="https://github.com/SANSEVIERIA-OU/kalliope/issues">
+#.   <2> = <a href="https://github.com/brianidavide/kalliope/issues">
 #: installa/index.html
 #, kalliope-markup
 msgctxt "in.file.controlla.se-no"
@@ -1276,7 +1276,7 @@ msgstr "Jeśli terminal nie znajdzie polecenia, wpisz <1>~/.local/bin/kalliope -
 #. Tags in the text (move the words, keep every tag, each inside the same tag):
 #.   <1> = <strong>
 #.   <2> = <code data-t-no="un comando">
-#.   <3> = <a href="https://github.com/SANSEVIERIA-OU/kalliope/issues">
+#.   <3> = <a href="https://github.com/brianidavide/kalliope/issues">
 #: installa/index.html
 #, kalliope-markup
 msgctxt "in.installa.se-no"
@@ -1880,8 +1880,8 @@ msgid "Salva questa pagina tra i preferiti del browser e ripassa da qui."
 msgstr "Dodaj stronę do zakładek w przeglądarce, żeby móc tu wrócić."
 
 #. Tags in the text (move the words, keep every tag, each inside the same tag):
-#.   <1> = <a href="https://github.com/SANSEVIERIA-OU/kalliope/releases.atom">
-#.   <2> = <a href="https://github.com/SANSEVIERIA-OU/kalliope/releases">
+#.   <1> = <a href="https://github.com/brianidavide/kalliope/releases.atom">
+#.   <2> = <a href="https://github.com/brianidavide/kalliope/releases">
 #: non-ancora/index.html
 #, kalliope-markup
 msgctxt "na.quando.feed"
@@ -3125,7 +3125,7 @@ msgid "Non c'è un indirizzo <1>e-mail</1>. Le segnalazioni passano dalle issue 
 msgstr "Nie mamy adresu <1>e-mail</1> do zgłoszeń. Przyjmujemy je w serwisie GitHub. Do zgłoszenia potrzebujesz tam konta."
 
 #. Tags in the text (move the words, keep every tag, each inside the same tag):
-#.   <1> = <a class="pillola azione" href="https://github.com/SANSEVIERIA-OU/kalliope/issues/new">
+#.   <1> = <a class="pillola azione" href="https://github.com/brianidavide/kalliope/issues/new">
 #: riunione/index.html
 #, kalliope-markup
 msgctxt "ai.testo.69"
@@ -3914,7 +3914,7 @@ msgid "Questo sito lo servono le pagine di GitHub (GitHub Pages), che registrano
 msgstr "Stronę udostępnia usługa GitHub Pages, która rejestruje żądania jak każdy serwer. Sama strona nie używa plików cookie, nie zbiera statystyk i nie wczytuje niczego z innych stron. <1><2>.github/workflows/pages.yml</2></1>"
 
 #. Tags in the text (move the words, keep every tag, each inside the same tag):
-#.   <1> = <a href="https://github.com/SANSEVIERIA-OU/kalliope">
+#.   <1> = <a href="https://github.com/brianidavide/kalliope">
 #: stato/index.html
 #, kalliope-markup
 msgctxt "st.codice.testo"

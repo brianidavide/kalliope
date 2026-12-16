@@ -1161,7 +1161,7 @@ msgstr "দুটি মানের প্রতিটি অক্ষর ও �
 
 #. Tags in the text (move the words, keep every tag, each inside the same tag):
 #.   <1> = <strong>
-#.   <2> = <a href="https://github.com/SANSEVIERIA-OU/kalliope/issues">
+#.   <2> = <a href="https://github.com/brianidavide/kalliope/issues">
 #: installa/index.html
 #, kalliope-markup
 msgctxt "in.file.controlla.se-no"
@@ -1276,7 +1276,7 @@ msgstr "কমান্ড খুঁজে না পেলে <1>~/.local/bin/k
 #. Tags in the text (move the words, keep every tag, each inside the same tag):
 #.   <1> = <strong>
 #.   <2> = <code data-t-no="un comando">
-#.   <3> = <a href="https://github.com/SANSEVIERIA-OU/kalliope/issues">
+#.   <3> = <a href="https://github.com/brianidavide/kalliope/issues">
 #: installa/index.html
 #, kalliope-markup
 msgctxt "in.installa.se-no"
@@ -1880,8 +1880,8 @@ msgid "Salva questa pagina tra i preferiti del browser e ripassa da qui."
 msgstr "ব্রাউজারে পাতাটি বুকমার্ক করে রাখুন, পরে আবার এখানে আসতে পারবেন।"
 
 #. Tags in the text (move the words, keep every tag, each inside the same tag):
-#.   <1> = <a href="https://github.com/SANSEVIERIA-OU/kalliope/releases.atom">
-#.   <2> = <a href="https://github.com/SANSEVIERIA-OU/kalliope/releases">
+#.   <1> = <a href="https://github.com/brianidavide/kalliope/releases.atom">
+#.   <2> = <a href="https://github.com/brianidavide/kalliope/releases">
 #: non-ancora/index.html
 #, kalliope-markup
 msgctxt "na.quando.feed"
@@ -3125,7 +3125,7 @@ msgid "Non c'è un indirizzo <1>e-mail</1>. Le segnalazioni passano dalle issue 
 msgstr "<1>ইমেলে</1> জানানোর ঠিকানা নেই। GitHub-এ একটি ইস্যু খুলে জানাতে পারেন। এর জন্য GitHub অ্যাকাউন্ট লাগবে।"
 
 #. Tags in the text (move the words, keep every tag, each inside the same tag):
-#.   <1> = <a class="pillola azione" href="https://github.com/SANSEVIERIA-OU/kalliope/issues/new">
+#.   <1> = <a class="pillola azione" href="https://github.com/brianidavide/kalliope/issues/new">
 #: riunione/index.html
 #, kalliope-markup
 msgctxt "ai.testo.69"
@@ -3912,7 +3912,7 @@ msgid "Questo sito lo servono le pagine di GitHub (GitHub Pages), che registrano
 msgstr "এই সাইটটি GitHub Pages থেকে পরিবেশন করা হয়। অন্য সার্ভারের মতো এটিও পাতা খোলার অনুরোধের রেকর্ড রাখে। সাইটটি কুকি ব্যবহার করে না, ভিজিটের পরিসংখ্যান রাখে না আর অন্য সাইট থেকে কিছু লোড করে না। <1><2>.github/workflows/pages.yml</2></1>"
 
 #. Tags in the text (move the words, keep every tag, each inside the same tag):
-#.   <1> = <a href="https://github.com/SANSEVIERIA-OU/kalliope">
+#.   <1> = <a href="https://github.com/brianidavide/kalliope">
 #: stato/index.html
 #, kalliope-markup
 msgctxt "st.codice.testo"

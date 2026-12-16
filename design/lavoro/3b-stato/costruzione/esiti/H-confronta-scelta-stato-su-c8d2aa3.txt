@@ -22,8 +22,8 @@ CONFRONTO 390×844 a 2300 px: 10 differenze su 36 cose nello schermo · pixel di
 Il confronto con la scelta non regge a 2 misure (foto e differenze in /tmp/lavoro-3bb-scelta-stato-2300)
 # confronta-scelta stato · c8d2aa3 contro H · y=6200
 CONFRONTO 1440×900 a 6200 px: 2 differenze su 24 cose nello schermo · pixel diversi 0,2%
-  MANCA p «sansevieria-ou.github.io/kalliope/stato/»: era a 386,650, 668×22
-  IN PIÙ span «https://sansevieria-ou.github.io/kalliope/it/sta»: a 386,651, 388×19
+  MANCA p «brianidavide.github.io/kalliope/stato/»: era a 386,650, 668×22
+  IN PIÙ span «https://brianidavide.github.io/kalliope/it/sta»: a 386,651, 388×19
 CONFRONTO 390×844 a 6200 px: 16 differenze su 36 cose nello schermo · pixel diversi 0,06%
   MANCA span «docs/releasing.md, settings.rs, paths.rs, main.r»: era a 53,145, 304×19
   MANCA span «packaging/linux, docs/releasing.md»: era a 53,459, 235×19

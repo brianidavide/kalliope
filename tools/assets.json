@@ -1,7 +1,7 @@
 {
   "_": "The files that go inside Kalliope, kept in the release tagged 'assets' of this repository. Written by tools/release_assets.py build (never by hand); read by tools/fetch_assets.py and by release_assets.py check. See docs/releasing.md.",
   "release": {
-    "repository": "SANSEVIERIA-OU/kalliope",
+    "repository": "brianidavide/kalliope",
     "tag": "assets"
   },
   "sources": {

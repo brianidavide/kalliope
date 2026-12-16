@@ -17,7 +17,7 @@ Leggi prima `design/incarichi/comune.md`. Ruolo: vibe-next:design-build.
 - `README.md`, `CHANGELOG.md`, `docs/virtual-microphone.md`, `docs/releasing.md`, `NOTICE`,
   `THIRD_PARTY_NOTICES.md`, `crates/app/ui/app.slint` (la finestra), `crates/app/src/main.rs`,
   `packaging/linux/*.metainfo.xml`, `packaging/linux/io.github.sansevieria_ou.kalliope.svg` (icona dell'app).
-- Release di prova pubblicata: https://github.com/SANSEVIERIA-OU/kalliope/releases/tag/v0.1-rc.1
+- Release di prova pubblicata: https://github.com/brianidavide/kalliope/releases/tag/v0.1-rc.1
   (.deb, .rpm, .tar.gz, PKGBUILD AUR, SHA256SUMS).
 - Materiale già pronto per il sito: `site/voce/{giulia,marco}-{1,2,3}.mp3` (voce vera di Kalliope, 24 kHz) con i
   testi scritti esattamente così:
@@ -38,7 +38,7 @@ Leggi prima `design/incarichi/comune.md`. Ruolo: vibe-next:design-build.
 - Voce scaricata al primo avvio: 53 MB, una volta, con verifica delle impronte; poi offline. Due voci: Giulia e Marco.
 - Misure (Ryzen 5 PRO 6650U): finestra 10,6 MB di RAM, 0% CPU a riposo; con voce ~117 MB; ~0,07 s di CPU per
   secondo di voce. Clonazione della propria voce: non c'è (forse in futuro, solo con consenso).
-- Sito su GitHub Pages: https://sansevieria-ou.github.io/kalliope/ , cartella `site/`, statico, senza passi di
+- Sito su GitHub Pages: https://brianidavide.github.io/kalliope/ , cartella `site/`, statico, senza passi di
   build né dipendenze npm (principio del progetto: zero dipendenze). Nessuna richiesta a terzi (niente font
   remoti, CDN, statistiche, cookie): coerente con la promessa di privacy. I dati della release (versione, nomi e
   link dei pacchetti, dimensioni) li inserisce al deploy uno script del coordinatore (`tools/site.py`) al posto di

@@ -53,7 +53,7 @@
         + v('arrivo-pagina/arrivo-1440x900.webm', "l'arrivo della home a grandezza vera, 1440×900", 720)
         + v('arrivo-pagina/arrivo-390x844.webm', "l'arrivo della home a grandezza vera, 390×844", 240);
     },
-    scheda: (d, r) => ['chiaro', 'scuro'].map(t => `<div class="ff ${t}"><div class="schede"><div class="scheda scelta"><img src="${d.base}piccola.svg" alt="">Kalliope · In riunione, alla pari</div><div class="scheda"><span class="globo"></span>Nuova scheda</div></div><div class="indirizzo"><div class="campo">sansevieria-ou.github.io/kalliope/it/</div></div></div>`).join(''),
+    scheda: (d, r) => ['chiaro', 'scuro'].map(t => `<div class="ff ${t}"><div class="schede"><div class="scheda scelta"><img src="${d.base}piccola.svg" alt="">Kalliope · In riunione, alla pari</div><div class="scheda"><span class="globo"></span>Nuova scheda</div></div><div class="indirizzo"><div class="campo">brianidavide.github.io/kalliope/it/</div></div></div>`).join(''),
     gnome: (d, r, stretto) => {
       const app = (src, n) => `<div class="app"><img src="${src}" alt="">${n}</div>`;
       const tutte = [app(V(r) + 'firefox-128.png', 'Firefox Nightly'), app(V(r) + 'gvim-256.png', 'GVim'), app(d.base + 'disegno.svg', 'Kalliope'), app(V(r) + 'imagemagick-256.png', 'ImageMagick'), app(VECCHIO(r), 'Kalliope (oggi)')];

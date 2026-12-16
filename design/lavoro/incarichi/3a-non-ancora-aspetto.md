@@ -38,7 +38,7 @@ ruolo di costruzione, senza ridisegnare; poi un giudice che non sei tu; poi il p
 - Il proprietario ha deciso che **i testi verranno riscritti da capo**: non rifinirli, non chiedere contenuti. Ma non
   inventare: nessuna funzione che il programma non ha, nessuna data promessa, nessuna alternativa di terzi (P6,
   «Regole»; dubbio E). Il feed delle release come modo di essere avvisati è segnato `[I]` nel documento: se lo usi,
-  verifica che esista (`https://github.com/SANSEVIERIA-OU/kalliope/releases.atom`) e scrivi l'esito.
+  verifica che esista (`https://github.com/brianidavide/kalliope/releases.atom`) e scrivi l'esito.
 - Prima di rendere, scrivi in `design/lavoro/3a-non-ancora/CONTENUTI.md` (direzione.md §6, punto 0) una riga per voce:
   dove sta nella pagina, oppure «lasciata fuori» con il motivo.
 

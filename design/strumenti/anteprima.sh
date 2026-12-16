@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: LicenseRef-SANSEVIERIA-1.1
 # Costruisce il sito con tools/site.py in una cartella nuova (site.py non scrive in site/) e stampa il percorso della cartella da servire.
 # Uso: sh design/strumenti/anteprima.sh NOME   -> /tmp/kalliope-anteprima/NOME  (contiene kalliope/, come sotto /kalliope/ su Pages)
-# Serve un file con la risposta dell'API delle release: /tmp/kalliope-lavoro/releases.json (gh api repos/SANSEVIERIA-OU/kalliope/releases)
+# Serve un file con la risposta dell'API delle release: /tmp/kalliope-lavoro/releases.json (gh api repos/brianidavide/kalliope/releases)
 set -e
 dest=/tmp/kalliope-anteprima/$1
 [ -e "$dest" ] && { echo "esiste già: $dest (scegli un altro nome)" >&2; exit 2; }

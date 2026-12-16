@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: LicenseRef-SANSEVIERIA-1.1
 # Publishes the website (website/, with design-system/) on GitHub Pages:
-# https://sansevieria-ou.github.io/kalliope/
+# https://brianidavide.github.io/kalliope/
 # tools/site.py fills in the release to download, so the site is rebuilt whenever the pages or the
 # design system change and after every release. It builds only the languages whose website/lingue/<xx>.po
 # is complete and checked, and says in this log which languages it left out and why (docs/translating.md).

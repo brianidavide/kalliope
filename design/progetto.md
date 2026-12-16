@@ -454,7 +454,7 @@ Ogni percorso: **persona → bisogno → ingresso → azioni e dati → regole �
 - **Azioni e dati.** Legge risposte brevi, ciascuna con fonte: cosa esce (nulla del testo; unico traffico: scarico della
   voce da `huggingface.co`, revisione fissata, impronte); cosa si installa e dove; permessi (nessun account); licenze
   (SANSEVIERIA 1.1; ONNX Runtime MIT; Klein Apache-2.0; Slint; Wiktionary CC BY-SA 4.0); impronte dei file e
-  attestazione di provenienza (`gh attestation verify <file> -R SANSEVIERIA-OU/kalliope`: **la v0.1-rc.1 non ce l'ha**, perché
+  attestazione di provenienza (`gh attestation verify <file> -R brianidavide/kalliope`: **la v0.1-rc.1 non ce l'ha**, perché
   fu pubblicata quando il repository era ancora privato; l'interrogazione dell'API con l'impronta vera del `.tar.gz` dà
   «Not Found», 12/11/2026; le release future sì, `releasing.md`); sorgente e istruzioni di
   compilazione; hosting del sito.
@@ -547,7 +547,7 @@ quantità e domande per ogni visita, è in `design/ricerca/piano.md`.
 Repository `/workspace/kalliope`: `README.md`, `CHANGELOG.md`, `CONTRIBUTING.md`, `NOTICE`, `THIRD_PARTY_NOTICES.md`,
 `LICENSE` (§2, §4, §5, §7), `docs/virtual-microphone.md`, `docs/releasing.md`, `benchmarks/engines/README.md`,
 `crates/app/ui/app.slint`, `crates/app/src/{main,engine,audio,catalog,download,settings,paths}.rs`, `crates/mic`,
-`packaging/linux/*` (metainfo, `.desktop`, icona). Release: https://github.com/SANSEVIERIA-OU/kalliope/releases/tag/v0.1-rc.1
+`packaging/linux/*` (metainfo, `.desktop`, icona). Release: https://github.com/brianidavide/kalliope/releases/tag/v0.1-rc.1
 (letta con `gh release view`, 12/11/2026: `.deb` 14.132.560 B, `.tar.gz` 19.165.753 B, `.rpm` 19.169.644 B,
 `kalliope-bin.PKGBUILD`, `SHA256SUMS`; prerelease). Materiale del sito: `site/voce/*.mp3`, `site/immagini/kalliope-finestra.png`.
 Coordinatore: `design/STATO.md`, `design/incarichi/{comune,progetto}.md`, `design/metodo-capacita.json`. Il proprietario:

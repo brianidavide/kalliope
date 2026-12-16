@@ -24,10 +24,10 @@ ok   con gli appunti veri il testo copiato è il comando · "sha256sum kalliope-
 ok   console pulita
 ok   senza il permesso del browser (chromium) la risposta è una sola: «Copiato» (false) oppure la frase per copiarlo a mano (true) · {"copiato":false,"errore":true}
 ok   console pulita
-ok   «Copia l'indirizzo» riesce: il testo copiato è l'indirizzo mostrato, uguale al canonical; la risposta compare, l'anello è sulla bolla · {"copiato":["https://sansevieria-ou.github.io/kalliope/it/installa/"],"indirizzo":"https://sansevieria-ou.github.io/kalliope/it/installa/","canonical":"https://sansevieria-ou.github.io/kalliope/it/installa/"}
+ok   «Copia l'indirizzo» riesce: il testo copiato è l'indirizzo mostrato, uguale al canonical; la risposta compare, l'anello è sulla bolla · {"copiato":["https://brianidavide.github.io/kalliope/it/installa/"],"indirizzo":"https://brianidavide.github.io/kalliope/it/installa/","canonical":"https://brianidavide.github.io/kalliope/it/installa/"}
 NO     la risposta sta nello schermo per intero, sotto la barra · [true,381,399]
 ok     console pulita
-ok   «Copia l'indirizzo» non riesce: la frase per copiarlo a mano, nessun anello, l'indirizzo selezionato · {"sel":"https://sansevieria-ou.github.io/kalliope/it/installa/","indirizzo":"https://sansevieria-ou.github.io/kalliope/it/installa/"}
+ok   «Copia l'indirizzo» non riesce: la frase per copiarlo a mano, nessun anello, l'indirizzo selezionato · {"sel":"https://brianidavide.github.io/kalliope/it/installa/","indirizzo":"https://brianidavide.github.io/kalliope/it/installa/"}
 NO     la risposta sta nello schermo per intero, sotto la barra · [true,381,421]
 ok     console pulita
 

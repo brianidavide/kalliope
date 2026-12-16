@@ -7,7 +7,7 @@ Version:        %{pkg_version}
 Release:        1
 Summary:        Type, and be heard in video calls
 License:        LicenseRef-SANSEVIERIA-1.1
-URL:            https://github.com/SANSEVIERIA-OU/kalliope
+URL:            https://github.com/brianidavide/kalliope
 ExclusiveArch:  x86_64
 
 # Linked libraries (glibc, libgcc, fontconfig, and libstdc++ for ONNX Runtime) are found by rpm.

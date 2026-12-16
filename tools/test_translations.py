@@ -306,7 +306,7 @@ HOME = """<!doctype html>
 """
 VECCHIA = """<!doctype html>
 <html lang="it"><head><meta charset="utf-8"><title>Vecchia</title>
-<link rel="canonical" href="https://sansevieria-ou.github.io/kalliope/vecchia/">
+<link rel="canonical" href="https://brianidavide.github.io/kalliope/vecchia/">
 <link rel="stylesheet" href="../stile/x.css"></head>
 <body><a href="../">Home</a> <a href="../immagini/icona.svg">icona</a> <p>{{kalliope.deb.size}}</p></body></html>
 """
@@ -816,9 +816,9 @@ class DaDestraASinistra(unittest.TestCase):
                          '<div class="t-corpo"><p class="t-riga" data-t-no="un\'impronta">737a98ea05b5085e54b2cae156970969880829fa946146bda1d458bb79def73c</p></div>'
                          # un tipo di testo che nessuna tabella nomina, come ne arriveranno in «in riunione» e in «aiuto»: deve essere isolato senza che nessuno aggiorni niente
                          '<ul><li data-t-no="un tipo mai visto">.deb · Ubuntu 24.04</li></ul><p><span data-t-no="un altro tipo mai visto">pactl list short sources</span></p>'
-                         '<p class="inoltra-indirizzo" data-t-no="l\'indirizzo della pagina"><span dir="ltr">https://sansevieria-ou.github.io/kalliope/ar/installa/</span></p></body></html>')
+                         '<p class="inoltra-indirizzo" data-t-no="l\'indirizzo della pagina"><span dir="ltr">https://brianidavide.github.io/kalliope/ar/installa/</span></p></body></html>')
     COPIABILI = ("sudo apt install ./kalliope-0.1-rc.1-amd64.deb", "Ctrl", "kalliope --version", "x86_64 pkg", "kalliope-0.1-rc.1-amd64.deb",
-                 "737a98ea05b5085e54b2cae156970969880829fa946146bda1d458bb79def73c", "https://sansevieria-ou.github.io/kalliope/ar/installa/", "14.1 MB",
+                 "737a98ea05b5085e54b2cae156970969880829fa946146bda1d458bb79def73c", "https://brianidavide.github.io/kalliope/ar/installa/", "14.1 MB",
                  ".deb · Ubuntu 24.04", "pactl list short sources")
 
     def test_il_testo_da_copiare_non_ha_isolamenti(self):
@@ -994,7 +994,7 @@ class FontiEIndirizzo(unittest.TestCase):
     """Le fonti dei fatti si aprono sul file alla versione mostrata, e l'indirizzo della pagina lo scrive la costruzione (incarico 3b-b, M5 e M7)."""
     PAGINA = """<!doctype html>
 <html lang="it"><head><meta charset="utf-8"><title data-t="t">Prova</title>
-<link rel="canonical" href="https://sansevieria-ou.github.io/kalliope/stato/"></head>
+<link rel="canonical" href="https://brianidavide.github.io/kalliope/stato/"></head>
 <body>
 <p data-t="fatto">Un fatto. <span class="fonte"><a href="{{kalliope.source.url}}/README.md" title="README.md" data-t-no="un percorso">README</a>, <a href="{{kalliope.source.url}}/crates/app/src/non-c-e.rs" title="x" data-t-no="un percorso">non-c-e.rs</a>, <a href="{{kalliope.tree.url}}/packaging/linux" title="x" data-t-no="un percorso">packaging/linux</a></span></p>
 <p class="indirizzo" data-t-no="l'indirizzo">{{kalliope.page.url}}</p>
@@ -1021,16 +1021,16 @@ class FontiEIndirizzo(unittest.TestCase):
 
     def test_gli_indirizzi_dei_file_vengono_dalla_versione(self):
         v, _ = sito_py.values(RILASCIO)
-        self.assertEqual(v["source.url"], "https://github.com/SANSEVIERIA-OU/kalliope/blob/v0.1")
-        self.assertEqual(v["tree.url"], "https://github.com/SANSEVIERIA-OU/kalliope/tree/v0.1")
+        self.assertEqual(v["source.url"], "https://github.com/brianidavide/kalliope/blob/v0.1")
+        self.assertEqual(v["tree.url"], "https://github.com/brianidavide/kalliope/tree/v0.1")
 
     def test_una_fonte_che_c_e_resta_un_collegamento_al_file_di_quella_versione(self):
         html, _ = self.costruisci(None)
-        self.assertIn('href="https://github.com/SANSEVIERIA-OU/kalliope/blob/v0.1/README.md"', html)
-        self.assertIn('href="https://github.com/SANSEVIERIA-OU/kalliope/tree/v0.1/packaging/linux"', html)
+        self.assertIn('href="https://github.com/brianidavide/kalliope/blob/v0.1/README.md"', html)
+        self.assertIn('href="https://github.com/brianidavide/kalliope/tree/v0.1/packaging/linux"', html)
         html, _ = self.costruisci(self.ALBERO)
-        self.assertIn('href="https://github.com/SANSEVIERIA-OU/kalliope/blob/v0.1/README.md"', html)
-        self.assertIn('href="https://github.com/SANSEVIERIA-OU/kalliope/tree/v0.1/packaging/linux"', html)
+        self.assertIn('href="https://github.com/brianidavide/kalliope/blob/v0.1/README.md"', html)
+        self.assertIn('href="https://github.com/brianidavide/kalliope/tree/v0.1/packaging/linux"', html)
 
     def test_una_fonte_che_a_quella_versione_non_c_e_resta_il_suo_nome_senza_collegamento(self):
         html, giornale = self.costruisci(self.ALBERO)

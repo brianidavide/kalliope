@@ -100,10 +100,10 @@ ok   con gli appunti veri il testo copiato è il comando · "sha256sum kalliope-
 ok   console pulita
 ok   senza il permesso del browser (chromium) la risposta è una sola: «Copiato» (false) oppure la frase per copiarlo a mano (true) · {"copiato":false,"errore":true}
 ok   console pulita
-ok   «Copia l'indirizzo» riesce: il testo copiato è l'indirizzo mostrato, uguale al canonical; la risposta compare, l'anello è sulla bolla · {"copiato":["https://sansevieria-ou.github.io/kalliope/ar/installa/"],"indirizzo":"https://sansevieria-ou.github.io/kalliope/ar/installa/","canonical":"https://sansevieria-ou.github.io/kalliope/ar/installa/"}
+ok   «Copia l'indirizzo» riesce: il testo copiato è l'indirizzo mostrato, uguale al canonical; la risposta compare, l'anello è sulla bolla · {"copiato":["https://brianidavide.github.io/kalliope/ar/installa/"],"indirizzo":"https://brianidavide.github.io/kalliope/ar/installa/","canonical":"https://brianidavide.github.io/kalliope/ar/installa/"}
 ok     la risposta sta nello schermo per intero, sotto la barra · [true,596,614]
 ok     console pulita
-ok   «Copia l'indirizzo» non riesce: la frase per copiarlo a mano, nessun anello, l'indirizzo selezionato · {"sel":"https://sansevieria-ou.github.io/kalliope/ar/installa/","indirizzo":"https://sansevieria-ou.github.io/kalliope/ar/installa/"}
+ok   «Copia l'indirizzo» non riesce: la frase per copiarlo a mano, nessun anello, l'indirizzo selezionato · {"sel":"https://brianidavide.github.io/kalliope/ar/installa/","indirizzo":"https://brianidavide.github.io/kalliope/ar/installa/"}
 ok     la risposta sta nello schermo per intero, sotto la barra · [true,596,640]
 ok     console pulita
 
@@ -123,7 +123,7 @@ ok   selezionando a mano file nella cartella (1) non si portano dietro segni inv
 ok   selezionando a mano cartella (1) non si portano dietro segni invisibili · {"conSegni":0,"primo":null}
 ok   selezionando a mano percorso nel pacchetto (2) non si portano dietro segni invisibili · {"conSegni":0,"primo":null}
 ok   selezionando a mano indirizzo della pagina (1) non si portano dietro segni invisibili · {"conSegni":0,"primo":null}
-ok   «Copia l'indirizzo»: gli appunti hanno l'indirizzo della pagina, senza segni invisibili · {"appunti":"https://sansevieria-ou.github.io/kalliope/ar/installa/","canonico":"https://sansevieria-ou.github.io/kalliope/ar/installa/"}
+ok   «Copia l'indirizzo»: gli appunti hanno l'indirizzo della pagina, senza segni invisibili · {"appunti":"https://brianidavide.github.io/kalliope/ar/installa/","canonico":"https://brianidavide.github.io/kalliope/ar/installa/"}
 ok   console pulita
 
 == ridotto · chromium 390x844 · da destra a sinistra
@@ -143,7 +143,7 @@ ok   il primo schermo è allo stato finale: «Tu · microfono «Kalliope»», ne
 ok   i terminali hanno tutte le righe (nessuna nascosta), le impronte intere e «Uguale, cifra per cifra» scritto · {"nascoste":0,"intere":true,"esito":1}
 NO   la finestra dice «Pronta», i file stanno nella cartella, le entrate sono finite (titoli, file) · {"finestra":"جاهز. في Zoom أو Tea","titoli":0,"pacchi":0}
 ok   la versione che il programma risponde c'è, scritta dalla costruzione (kalliope 0.1) · kalliope 0.1
-ok   l'indirizzo c'è (lo scrive la costruzione), nessuno scorrimento di lato · https://sansevieria-ou.github.io/kalliope/ar/installa/, 390 contro 390
+ok   l'indirizzo c'è (lo scrive la costruzione), nessuno scorrimento di lato · https://brianidavide.github.io/kalliope/ar/installa/, 390 contro 390
 ok   senza JavaScript «Fedora»: la scelta cambia pulsante, riga e comandi (1 in «Installa») · {"scelta":"rpm","pulsanti":["Scarica il .rpm 19.2 م.ب"],"dice":["Fedora attuale: il pacchetto .rpm"],"comandiInstalla":1,"comandiControllo":2,"cartellaFile":1,"terminale":["sudo dnf install ./kalliope-0.1-rc.1-x86_64.rpm"],"togli":1}
 ok   senza JavaScript «Arch»: la scelta cambia pulsante, riga e comandi (3 in «Installa») · {"scelta":"arch","pulsanti":["Vai ai comandi per Arch"],"dice":["Arch Linux: la ricetta PKGBUILD, che non compila nulla"],"comandiInstalla":3,"comandiControllo":0,"cartellaFile":1,"terminale":["makepkg -si"],"togli":1}
 ok   senza JavaScript «Altre»: la scelta cambia pulsante, riga e comandi (3 in «Installa») · {"scelta":"tar","pulsanti":["Scarica l'archivio 19.2 م.ب"],"dice":["Le altre distribuzioni: l'archivio, che si installa senza password"],"comandiInstalla":3,"comandiControllo":2,"cartellaFile":1,"terminale":["./install"],"togli":1}

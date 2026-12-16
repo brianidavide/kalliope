@@ -57,7 +57,7 @@ of every language.
 Dates and sizes come from the CLDR data of the language (tools/data/cldr.json, made by tools/cldr_data.py): Italian "14,1 MB",
 English "14.1 MB", French "14,1 Mo". The release offered is the newest one that is not a prerelease; while there is none, the
 newest prerelease. Release data comes from the public GitHub API (GH_TOKEN or GITHUB_TOKEN is used when set, to avoid the
-anonymous rate limit), or from --release-json, a saved answer of `GET /repos/SANSEVIERIA-OU/kalliope/releases`, to work offline.
+anonymous rate limit), or from --release-json, a saved answer of `GET /repos/brianidavide/kalliope/releases`, to work offline.
 
 Options for tests, never for the published site:
     --pseudo        also build en-XA (accented, 40% longer) and ar-XB (right to left): the Italian catalogue run through
@@ -95,8 +95,8 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from i18n import catalogo, cldr, pagina, plurali, pseudo  # noqa: E402
 import marchio  # noqa: E402
 
-REPO = "SANSEVIERIA-OU/kalliope"
-BASE_URL = "https://sansevieria-ou.github.io/kalliope/"
+REPO = "brianidavide/kalliope"
+BASE_URL = "https://brianidavide.github.io/kalliope/"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "website"
 SYSTEM = ROOT / "design-system"

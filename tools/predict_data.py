@@ -158,7 +158,7 @@ Each file holds word counts (how often each word, pair and triple of words appea
   contributors of Wikipedia.
 
 The dates of the texts used are in SOURCES.json. The counts were made with tools/predict_data.py of
-Kalliope (https://github.com/SANSEVIERIA-OU/kalliope); words, pairs and triples seen too rarely were
+Kalliope (https://github.com/brianidavide/kalliope); words, pairs and triples seen too rarely were
 left out. These files are shared under CC BY-SA 4.0
 (https://creativecommons.org/licenses/by-sa/4.0/legalcode).
 """

@@ -338,7 +338,7 @@ https://huggingface.co/{src['repository']}, revision {rev}
 encoder.onnx, decoder.onnx and model.json are the files of the onnx/ folder of that revision,
 unchanged. Licence: Apache License 2.0, in LICENSE (the repository's own copy).
 
-Kalliope (https://github.com/SANSEVIERIA-OU/kalliope) speaks with them as Giulia and Marco.
+Kalliope (https://github.com/brianidavide/kalliope) speaks with them as Giulia and Marco.
 """)
     return [("klein", f"klein-tts-x1.5-pro-{rev[:7]}", folder, {})]
 
@@ -436,7 +436,7 @@ Source:
 Licence: Creative Commons Attribution 4.0 International (CC BY 4.0),
 https://creativecommons.org/licenses/by/4.0/ ; the text is in LICENSE.
 
-Changes made by Kalliope (https://github.com/SANSEVIERIA-OU/kalliope): the weights were exported to
+Changes made by Kalliope (https://github.com/brianidavide/kalliope): the weights were exported to
 ONNX with Kyutai's code (https://github.com/{c['repository']}, commit {c['commit']}, MIT) by
 tools/pocket_export/ of Kalliope:
 - flow_lm.onnx: one step of the flow language model, its weights quantized to 8 bits;

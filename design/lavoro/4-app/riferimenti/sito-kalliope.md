@@ -4,7 +4,7 @@ Legenda: **[O]** osservato in foto/video salvati · **[M]** misurato (`valori.js
 Non è un concorrente: la scheda segue lo stesso formato per poter mettere i valori accanto agli altri.
 
 ## 1. Scheda
-- https://sansevieria-ou.github.io/kalliope/it/ (home) e `/it/riunione/` (visitate in Chrome il 26/11/2026, 1440×900 a densità 1, tema «scuro» e tema «chiaro» emulati). Foto: `foto/kal-01-home-scuro.png`, `foto/kal-02-home-chiaro.png`, `foto/kal-03-riunione.png`. Misure: `valori/kalliope-sito-home-scuro-desktop.json`, `valori/kalliope-sito-home-chiaro-desktop.json`, `valori/kalliope-sito-riunione-desktop.json`. Video della demo della home: `video/kalliope-demo-home.mp4`, misura `video/kalliope-demo-home-mv/` (zona 700,90,650×700).
+- https://brianidavide.github.io/kalliope/it/ (home) e `/it/riunione/` (visitate in Chrome il 26/11/2026, 1440×900 a densità 1, tema «scuro» e tema «chiaro» emulati). Foto: `foto/kal-01-home-scuro.png`, `foto/kal-02-home-chiaro.png`, `foto/kal-03-riunione.png`. Misure: `valori/kalliope-sito-home-scuro-desktop.json`, `valori/kalliope-sito-home-chiaro-desktop.json`, `valori/kalliope-sito-riunione-desktop.json`. Video della demo della home: `video/kalliope-demo-home.mp4`, misura `video/kalliope-demo-home-mv/` (zona 700,90,650×700).
 - Non visto: telefono, le altre pagine (stato, installa, aiuto), la pagina `/it/in-riunione/` dà «Pagina non trovata» (l'indirizzo giusto è `/it/riunione/`; `foto/kal-03-in-riunione.png`). Nella foto di `/it/riunione/` la pagina era a metà dell'entrata animata.
 
 ## 2. Premio

@@ -27,8 +27,8 @@ ok   cambiando misura con il fuoco su un collegamento della risposta, il fuoco n
 ok   console pulita
 
 == copia · firefox 1440x900
-ok   la copia riesce: il testo copiato è quello della bolla e finisce con l'indirizzo · "Kalliope: scrivi una frase e una voce italiana la dice nella riunione. Oggi è una versione di prova, solo per Linux, provata fino al microfono e non ancora in una riunione vera. Senza account e senza prezzo; il testo resta sul computer.\nhttps://sansevieria-ou.github.io/kalliope/it/stato/"
-ok   l'indirizzo mostrato, quello copiato e il canonical sono lo stesso (nella cartella della lingua) · https://sansevieria-ou.github.io/kalliope/it/stato/ | https://sansevieria-ou.github.io/kalliope/it/stato/
+ok   la copia riesce: il testo copiato è quello della bolla e finisce con l'indirizzo · "Kalliope: scrivi una frase e una voce italiana la dice nella riunione. Oggi è una versione di prova, solo per Linux, provata fino al microfono e non ancora in una riunione vera. Senza account e senza prezzo; il testo resta sul computer.\nhttps://brianidavide.github.io/kalliope/it/stato/"
+ok   l'indirizzo mostrato, quello copiato e il canonical sono lo stesso (nella cartella della lingua) · https://brianidavide.github.io/kalliope/it/stato/ | https://brianidavide.github.io/kalliope/it/stato/
 ok   l'indirizzo si legge da sinistra a destra: comincia con «https» e finisce con la barra · {"primo":"h","ultimo":"/","aSinistra":true}
 ok   la copia riesce: la risposta compare, l'errore no, la bolla ha l'anello, il posto della risposta è uno stato annunciato · {"fatto":true,"errore":true,"anello":true,"stato":"status"}
 ok   la risposta sta nello schermo, sotto la barra, vicino al comando · {"top":693,"bottom":713,"comando":680,"vh":900,"barra":72}

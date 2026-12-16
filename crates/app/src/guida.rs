@@ -5,7 +5,7 @@
 use crate::Situazione;
 
 /// The published website, without the language.
-const SITE: &str = "https://sansevieria-ou.github.io/kalliope/";
+const SITE: &str = "https://brianidavide.github.io/kalliope/";
 
 /// The pages of the website in the language of the program. A language is in the program only when the website has it too (the
 /// catalogue is one file for both: a language counts as ready when both are complete), so the folder is there. The pseudo-languages
@@ -69,19 +69,19 @@ mod tests {
     fn each_problem_opens_the_place_the_website_keeps_for_it() {
         assert_eq!(
             Guida::NessunoSente.url(),
-            "https://sansevieria-ou.github.io/kalliope/it/riunione/#non-mi-sentono"
+            "https://brianidavide.github.io/kalliope/it/riunione/#non-mi-sentono"
         );
         assert_eq!(
             Guida::MancaMicrofono.url(),
-            "https://sansevieria-ou.github.io/kalliope/it/riunione/#non-compare"
+            "https://brianidavide.github.io/kalliope/it/riunione/#non-compare"
         );
         assert_eq!(
             Guida::VoceNonParte.url(),
-            "https://sansevieria-ou.github.io/kalliope/it/installa/#installa"
+            "https://brianidavide.github.io/kalliope/it/installa/#installa"
         );
         assert_eq!(
             Guida::Errori.url(),
-            "https://sansevieria-ou.github.io/kalliope/it/riunione/#f-errori"
+            "https://brianidavide.github.io/kalliope/it/riunione/#f-errori"
         );
     }
 

@@ -7,7 +7,7 @@
 <title data-t="in.titolo">Installa Kalliope su Linux: i comandi da copiare, e come sai che ogni passo è riuscito</title>
 <meta name="description" content="Come installare Kalliope su Debian, Ubuntu, Fedora, Arch e le altre distribuzioni Linux: il file giusto, il controllo dell'impronta, il comando da copiare, la voce, e il microfono «Kalliope» nell'app della riunione." data-t-content="in.descrizione">
 <meta name="theme-color" content="#420017">
-<link rel="canonical" href="https://sansevieria-ou.github.io/kalliope/installa/">
+<link rel="canonical" href="https://brianidavide.github.io/kalliope/installa/">
 <link rel="preload" href="../design-system/caratteri/lexend/Lexend-wght-latino.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../design-system/token.css">
 <link rel="stylesheet" href="../design-system/base.css">
@@ -236,7 +236,7 @@
           <p data-sistema="arch" data-t="in.file.controlla.arch">Per Arch il controllo lo fa la ricetta: prima di installare, makepkg confronta l'impronta dell'archivio che scarica. Non c'è niente da scrivere.</p>
           <div class="esito-passo" data-sistema="deb rpm tar">
             <p class="riuscito" data-t="in.file.controlla.riuscito"><strong>Riuscito</strong> se i due numeri sono identici, cifra per cifra.</p>
-            <p class="se-no" data-t="in.file.controlla.se-no"><strong>Se no</strong>, non installare il file: scaricalo di nuovo e rifai il controllo. Se il numero resta diverso, <a href="https://github.com/SANSEVIERIA-OU/kalliope/issues">segnalalo</a>.</p>
+            <p class="se-no" data-t="in.file.controlla.se-no"><strong>Se no</strong>, non installare il file: scaricalo di nuovo e rifai il controllo. Se il numero resta diverso, <a href="https://github.com/brianidavide/kalliope/issues">segnalalo</a>.</p>
           </div>
           <p class="nota-passo" data-t="in.file.controlla.tutti">Per controllare tutti i file insieme c'è il file <a href="{{kalliope.sums.url}}">SHA256SUMS</a>: scaricalo nella stessa cartella e scrivi <code data-t-no="un comando">sha256sum -c SHA256SUMS --ignore-missing</code>.</p>
           <p class="nota-passo" data-t="in.file.controlla.attestazione">Ogni file ha anche l'attestazione di provenienza: <code data-t-no="un comando">gh attestation verify</code>, il comando di GitHub, dice se è stato costruito da questa versione del codice. Il resto per chi controlla è in <a href="../stato/#controllare">Stato e limiti</a>.</p>
@@ -309,7 +309,7 @@
           <div class="esito-passo">
             <p class="riuscito" data-t="in.installa.riuscito"><strong>Riuscito</strong> se, scrivendo <code data-t-no="un comando">kalliope --version</code>, il terminale risponde <code data-t-no="ciò che risponde il programma">kalliope {{kalliope.program.version}}</code>.</p>
             <p class="riuscito-tar" data-sistema="tar" data-t="in.installa.riuscito.tar">Se il comando non si trova, scrivi <code data-t-no="un comando">~/.local/bin/kalliope --version</code>: ~/.local/bin può non essere fra le cartelle dei comandi. Kalliope è comunque nel menu.</p>
-            <p class="se-no" data-t="in.installa.se-no"><strong>Se no</strong>: se mancano dipendenze, o un messaggio parla di GLIBC, il sistema è troppo vecchio. Scrivi <code data-t-no="un comando">ldd --version | head -n 1</code>: il numero in fondo alla riga deve essere almeno 2.39. Se è così e non va lo stesso, <a href="https://github.com/SANSEVIERIA-OU/kalliope/issues">segnalalo</a> con il messaggio intero.</p>
+            <p class="se-no" data-t="in.installa.se-no"><strong>Se no</strong>: se mancano dipendenze, o un messaggio parla di GLIBC, il sistema è troppo vecchio. Scrivi <code data-t-no="un comando">ldd --version | head -n 1</code>: il numero in fondo alla riga deve essere almeno 2.39. Se è così e non va lo stesso, <a href="https://github.com/brianidavide/kalliope/issues">segnalalo</a> con il messaggio intero.</p>
           </div>
           <p class="nota-passo" data-t="in.installa.provato">Ogni pacchetto è provato da uno script prima di uscire: si installa, Kalliope dice una frase con la voce, poi si toglie. <a href="../stato/#provato">Fin dove è provato</a></p>
           <details class="togli">
@@ -445,7 +445,7 @@
       </div>
       <div class="comandi">
         <a class="pillola azione" href="../riunione/" data-t="in.microfono.riunione">Usalo in una riunione</a>
-        <a class="collegamento" href="https://github.com/SANSEVIERIA-OU/kalliope/issues" data-t="in.microfono.segnala">Se un passo non va, segnalalo (serve un account GitHub)<span class="freccia" aria-hidden="true"></span></a>
+        <a class="collegamento" href="https://github.com/brianidavide/kalliope/issues" data-t="in.microfono.segnala">Se un passo non va, segnalalo (serve un account GitHub)<span class="freccia" aria-hidden="true"></span></a>
       </div>
       <p class="fatti segnala-come" data-t="in.microfono.segnala-come">Scrivi la distribuzione, la versione di PipeWire, che cosa è successo e la frase che la finestra mostrava; non incollare le frasi che hai detto.</p>
 

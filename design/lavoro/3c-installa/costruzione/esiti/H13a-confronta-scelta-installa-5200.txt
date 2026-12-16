@@ -1,6 +1,6 @@
 # confronta-scelta · installa a 5200 px, con ammesse.json · scelta P (548a6f2) · adesso H13i · 20/11/2026 16:27 · carico: PSI CPU some avg10=0.19 avg60=0.11 · load 2.05 2.43 3.16 su 12 CPU · memoria disponibile 6833 MB
 CONFRONTO 1440×900 a 5200 px: solo differenze ammesse su 39 cose nello schermo · pixel diversi 0,18%
-  ammessa MANCA span «https://sansevieria-ou.github.io/kalliope/it/ins»: era a 786,383, 423×20 · perché: l'indirizzo della pagina va a capo dopo una barra (`<wbr>`), il testo copiato non cambia (esame a 320 px, SPEZZATA)
+  ammessa MANCA span «https://brianidavide.github.io/kalliope/it/ins»: era a 786,383, 423×20 · perché: l'indirizzo della pagina va a capo dopo una barra (`<wbr>`), il testo copiato non cambia (esame a 320 px, SPEZZATA)
   ammessa IN PIÙ span «https:/ / sansevieria-ou.github.io/ kalliope/ it»: a 786,383, 424×20 · perché: l'indirizzo della pagina va a capo dopo una barra (`<wbr>`), il testo copiato non cambia (esame a 320 px, SPEZZATA)
 CONFRONTO 390×844 a 5200 px: 3 differenze su 27 cose nello schermo · pixel diversi 27,18%
   MANCA p «Installa curl con il gestore dei pacchetti della»: era a 20,-31, 350×42
@@ -21,7 +21,7 @@ CONFRONTO 1366×640 a 5200 px: 7 differenze su 36 cose nello schermo · pixel di
   ammessa SPOSTATO section#microfono: y -937→-959 (-22), con 17 differenze di ciò che ha dentro · perché: ogni passo segue l'altezza dei passi sopra («Installa», «Apri»), che sono cambiati
   ammessa SPOSTATO span.luce-tratto: y -921→-943 (-22) · perché: le luci di tratto stanno dentro i passi e li seguono
   ammessa SPOSTATO span «kalliope --version non risponde»: y 203.5→181.5 (-22) · perché: domanda 1
-  ammessa MANCA span «https://sansevieria-ou.github.io/kalliope/it/ins»: era a 749,148, 423×20 · perché: l'indirizzo della pagina va a capo dopo una barra (`<wbr>`), il testo copiato non cambia (esame a 320 px, SPEZZATA)
+  ammessa MANCA span «https://brianidavide.github.io/kalliope/it/ins»: era a 749,148, 423×20 · perché: l'indirizzo della pagina va a capo dopo una barra (`<wbr>`), il testo copiato non cambia (esame a 320 px, SPEZZATA)
   ammessa IN PIÙ span «https:/ / sansevieria-ou.github.io/ kalliope/ it»: a 749,126, 424×20 · perché: l'indirizzo della pagina va a capo dopo una barra (`<wbr>`), il testo copiato non cambia (esame a 320 px, SPEZZATA)
 CONFRONTO 1024×768 a 5200 px: 1 differenze su 31 cose nello schermo · pixel diversi 22,25%
   MANCA a «pagina Aiuto»: era a 332,10, 91×18

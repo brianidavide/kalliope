@@ -135,7 +135,7 @@ copia dei pesi di V-4; se manca, copiarla da `/workspace/kalliope/materiali-loca
 ### Il comando per caricarli (dopo il permesso del proprietario)
 
 ```sh
-gh release create assets --repo SANSEVIERIA-OU/kalliope --target main --prerelease --latest=false \
+gh release create assets --repo brianidavide/kalliope --target main --prerelease --latest=false \
   --title 'Files that go inside Kalliope' --notes-file /tmp/p2-release/assets-release-notes.md \
   /tmp/p2-release/onnxruntime-linux-x64-1.32.0.tar.xz /tmp/p2-release/onnxruntime-osx-arm64-1.32.0.tar.xz \
   /tmp/p2-release/onnxruntime-win-x64-1.32.0.tar.xz /tmp/p2-release/klein-tts-x1.5-pro-25e0e73.tar.xz \

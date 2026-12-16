@@ -56,20 +56,20 @@ push su `main` di `rilascio-0.1` (sezione «Al push su main»). **Problemi apert
   `kalliope-bin.PKGBUILD` che scrive `build-packages.sh`.
 - **Prove su GitHub, ramo `prova-rilasci`** (lì un commit `TEMPORARY` fa partire la release anche ai push di quel ramo; un ramo che non
   è `main` non pubblica mai, e questa è una regola anche del workflow vero):
-  - A, 0.1 non segnata: https://github.com/SANSEVIERIA-OU/kalliope/actions/runs/44795817981 — «CHANGELOG.md says 0.1 is not yet
+  - A, 0.1 non segnata: https://github.com/brianidavide/kalliope/actions/runs/44795817981 — «CHANGELOG.md says 0.1 is not yet
     released: nothing to release», pacchetti, pubblicazione e AUR saltati.
-  - B, 0.1 segnata, nessun tag: https://github.com/SANSEVIERIA-OU/kalliope/actions/runs/44795990295 — «this releases v0.1», pacchetti
+  - B, 0.1 segnata, nessun tag: https://github.com/brianidavide/kalliope/actions/runs/44795990295 — «this releases v0.1», pacchetti
     costruiti e provati (tarball, `.deb`, `.rpm` in Fedora, PKGBUILD in Arch: ognuno parla con Giulia 2 225 ms e con la voce preparata
     1 920 ms), Publish saltato. **AUR try rosso**: PKGBUILD, `.SRCINFO`, `makepkg` e `kalliope --version` («kalliope 0.1») giusti, poi
     `test -e` sul collegamento della licenza è fallito: nell'immagine Arch il file a cui punta non c'è (lo stesso motivo per cui
     `test-packages.sh` controlla il collegamento con `test -L`, commit `5eab67d`). Corretto alla causa in `b8bc1cd` (si controlla il
     collegamento, con un messaggio).
-  - C, 0.1 segnata e un tag `v0.1` finto aggiunto all'elenco: https://github.com/SANSEVIERIA-OU/kalliope/actions/runs/44798327192 —
+  - C, 0.1 segnata e un tag `v0.1` finto aggiunto all'elenco: https://github.com/brianidavide/kalliope/actions/runs/44798327192 —
     «v0.1 is already tagged: nothing to release», tutto il resto saltato.
-  - B di nuovo, con la correzione: https://github.com/SANSEVIERIA-OU/kalliope/actions/runs/44798655088 — verde: pacchetti costruiti e provati, AUR try verde
+  - B di nuovo, con la correzione: https://github.com/brianidavide/kalliope/actions/runs/44798655088 — verde: pacchetti costruiti e provati, AUR try verde
     (PKGBUILD con `pkgrel=1`, `.SRCINFO`, `makepkg`, installato, «kalliope 0.1», tolto). Un commit `TEMPORARY` stampa il `pacman.conf`
     dell'immagine: `NoExtract = usr/share/gtk-doc/html/* usr/share/doc/*`. La causa è confermata.
-  - CI del ramo: https://github.com/SANSEVIERIA-OU/kalliope/actions/runs/44795990106 (verde).
+  - CI del ramo: https://github.com/brianidavide/kalliope/actions/runs/44795990106 (verde).
 - **Un mio errore, corretto**: il primo push di `prova-rilasci` (commit `8dc5f91`) conteneva per sbaglio la modifica non mia di
   `design/STATO.md` che c'era nell'albero di lavoro (`git commit -a`). Tolta subito: commit rifatto senza quel file e ramo
   ripubblicato con `--force-with-lease`; `design/STATO.md` è di nuovo soltanto modificato nell'albero, come l'ho trovato. Il commit
@@ -114,13 +114,13 @@ push su `main` di `rilascio-0.1` (sezione «Al push su main»). **Problemi apert
   arrivo («versione 0.1»); il varco (github.com, «le voci, dal pacchetto», «Nessuna connessione»), le licenze con Pocket TTS e Slint
   1.19; pagina intera. A 1440 e a 390, nessun errore nella console. Nelle foto di una sezione la barra del sito, che resta in cima
   mentre si scorre, copre la parte alta: è la barra, non un difetto.
-- **Release a mano su `rilascio-0.1`** (costruisce, prova, AUR try, non pubblica): https://github.com/SANSEVIERIA-OU/kalliope/actions/runs/44798760227 — verde. «A push of this commit to main: 0.1 is
+- **Release a mano su `rilascio-0.1`** (costruisce, prova, AUR try, non pubblica): https://github.com/brianidavide/kalliope/actions/runs/44798760227 — verde. «A push of this commit to main: 0.1 is
   marked released and v0.1 does not exist yet: this releases v0.1», poi «Build and test only…». AppStream validato con la descrizione
   nuova («Validation was successful»). Pacchetti costruiti e provati sui quattro sistemi (Giulia 2 225 ms, voce preparata 1 920 ms).
   Publish saltato. AUR try verde: `pkgrel=1`, `.SRCINFO` con `pkgver = 0.1` e lo SHA dell'archivio, `makepkg`, installato, «kalliope
   0.1», tolto; push saltato; artefatto `aur-kalliope-bin`.
-- **CI a mano su `rilascio-0.1`** (Linux, Windows, macOS): https://github.com/SANSEVIERIA-OU/kalliope/actions/runs/44798765448 — Linux, Windows e macOS verdi. CI del push:
-  https://github.com/SANSEVIERIA-OU/kalliope/actions/runs/44798747656, verde.
+- **CI a mano su `rilascio-0.1`** (Linux, Windows, macOS): https://github.com/brianidavide/kalliope/actions/runs/44798765448 — Linux, Windows e macOS verdi. CI del push:
+  https://github.com/brianidavide/kalliope/actions/runs/44798747656, verde.
 
 ## Consegna
 

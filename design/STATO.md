@@ -15,7 +15,7 @@ Metodo: skill vibe-next design-system-generator 0.45.0.
 | 4. Direzione | fatto | design-build (sonnet) | 12/11 20:30 → 20:35 | «Carta e voce»: cammino a pagine per compito (scartate: pagina narrata, porte per persona); ambizione A1-A5; controlla-direzione uscita 0, 73 decisioni, copertura 432/432 |
 | 5. Primo percorso completo (cancello) | fatto, in attesa dell'approvazione del proprietario | design-build (sonnet) → design-visual (sonnet) → design-build | costruzione 91 min (687k token); revisione 28 min (355k); correzioni 34 min (840k) | 8 pagine + catalogo; revisione: 2 bloccanti (Aiuto senza risultato, telefono), 9 importanti, riconoscibilità media; il coordinatore ha verificato i fatti (3 correzioni) |
 | 6. Prove complete (15 dispositivi × 3 motori) | da fare, dopo l'approvazione | | | |
-| 7. Pubblicazione su Pages | fatto (primo percorso) | coordinatore | 12/11 23:00 | https://sansevieria-ou.github.io/kalliope/ (commit 6fdc377); campioni anche in Opus (Firefox di prova non decodificava l'MP3) |
+| 7. Pubblicazione su Pages | fatto (primo percorso) | coordinatore | 12/11 23:00 | https://brianidavide.github.io/kalliope/ (commit 6fdc377); campioni anche in Opus (Firefox di prova non decodificava l'MP3) |
 
 Correzioni al prodotto nate dalla scheda (coordinatore, 12/11): README «52 MB» → 53 MB; errori del microfono spiegati
 in italiano e avvisi che non bloccano la scrittura (commit 3701c7b); foto della finestra rifatta con le impostazioni
