@@ -4,6 +4,13 @@ Kalliope's versions go up one step at a time (0.1, 0.2 … 0.9, 1.0, 1.1 …). E
 published for every supported system (see [docs/releasing.md](docs/releasing.md)). This file lists
 what each version brings, for the people who use it.
 
+## 1.4 — 16 December 2026
+
+A badge the right way round.
+
+- **«Made with Slint» reads right in Arabic and Urdu.** In «Informazioni», with the window written
+  from right to left, the badge of Slint was mirrored and read backwards. Now it reads as it should.
+
 ## 1.3 — 16 December 2026
 
 Who holds the rights.
