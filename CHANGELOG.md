@@ -4,6 +4,14 @@ Kalliope's versions go up one step at a time (0.1, 0.2 … 0.9, 1.0, 1.1 …). E
 published for every supported system (see [docs/releasing.md](docs/releasing.md)). This file lists
 what each version brings, for the people who use it.
 
+## 1.2 — 16 December 2026
+
+Kalliope has a new address.
+
+- **A new home on GitHub.** The website is now <https://brianidavide.github.io/kalliope/> and the
+  code and the downloads are at <https://github.com/brianidavide/kalliope>. The «Aiuto» links in
+  the program open the new website. The old addresses still lead to the new ones.
+
 ## 1.1 — 9 December 2026
 
 A voice of your own that asks and exclaims.
